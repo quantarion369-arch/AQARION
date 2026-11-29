@@ -1,0 +1,14 @@
+PASS row counts match gens
+PASS d1.d2 = 0 over Z[x] (bad rows=0)
+PASS d2.d3 = 0 over Z[x] (bad rows=0)
+PASS d3.d4 = 0 over Z[x] (bad rows=0)
+PASS d4.d5 = 0 over Z[x] (bad rows=0)
+PASS weight-homogeneous (bad terms=0)
+PASS minimal: no constant entries
+PASS D1 rows are zero-sum binomials
+coeff set [-1, 1]
+var-degree coord 0 (rank,consistent,sol)= (10, True, ['0', '1', '0', '0', '0', '0', '1', '1', '1', '1'])
+var-degree coord 1 (rank,consistent,sol)= (10, True, ['0', '0', '1', '0', '0', '1', '0', '1', '1', '1'])
+var-degree coord 2 (rank,consistent,sol)= (10, True, ['0', '0', '0', '1', '0', '1', '1', '0', '1', '1'])
+var-degree coord 3 (rank,consistent,sol)= (10, True, ['0', '0', '0', '0', '1', '1', '1', '1', '0', '1'])
+var-degree coord 4 (rank,consistent,sol)= (10, True, ['-1', '0', '0', '0', '0', '1', '1', '1', '1', '2'])

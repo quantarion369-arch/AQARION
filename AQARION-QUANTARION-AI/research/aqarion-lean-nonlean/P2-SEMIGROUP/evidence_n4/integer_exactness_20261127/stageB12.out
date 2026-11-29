@@ -1,0 +1,4 @@
+nohup: ignoring input
+WMAX 12 max gen weight 12
+strands 13447 integer-exact (all unit pivots) 13447 not exact 0 unresolved 0
+coker rank histogram (S/I piece rank) {1: 13447}

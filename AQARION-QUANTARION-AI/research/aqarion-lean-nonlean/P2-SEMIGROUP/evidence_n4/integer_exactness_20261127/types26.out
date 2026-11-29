@@ -1,0 +1,7 @@
+nohup: ignoring input
+cone lattice pts 430262 semigroup pts 430262 EQUAL
+profiles: 22966 new by weight: [1, 5, 20, 52, 117, 225, 395, 631, 925, 1265, 1611, 1935, 2170, 2304, 2289, 2161, 1896, 1578, 1218, 886, 586, 360, 192, 96, 36, 12, 0]
+unresolved (non-unit pivots) profiles: 0 []
+Betti by (degree,weight): {(0, 0): 1, (1, 3): 8, (1, 4): 6, (2, 4): 3, (2, 5): 24, (2, 6): 8, (3, 6): 8, (3, 7): 24, (3, 8): 3, (4, 8): 6, (4, 9): 8, (5, 12): 1}
+totals by degree: {0: 1, 1: 14, 2: 35, 3: 35, 4: 14, 5: 1}
+Betti at weight>12: []

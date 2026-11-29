@@ -1,0 +1,14 @@
+nohup: ignoring input
+n = 5 generators = 12 dim = 6 weights = [1, 3]
+relations hold: True
+facets computed: 15 formula facets: 15 SAME: True
+heights in {0,1}: True each facet has {6} generators at height 1; CAP = 6
+NORMALITY (parallelepiped check): subsets 529 max det 4 points outside S: 0 -> NORMAL
+NONFREE: orbit reps 378 points 6246 unresolved 0 time 60.6
+Betti by (degree,weight): {(0, 0): 1, (1, 4): 10, (1, 6): 10, (2, 5): 4, (2, 7): 40, (2, 9): 20, (3, 8): 15, (3, 10): 60, (3, 12): 15, (4, 11): 20, (4, 13): 40, (4, 15): 4, (5, 14): 10, (5, 16): 10, (6, 20): 1}
+totals by degree: {0: 1, 1: 20, 2: 64, 3: 90, 4: 64, 5: 20, 6: 1} sum 260 alternating 0
+duality symmetric: True top cell 1
+CELL FORMULA vs computed (degrees <=3 and >=codim-3): MATCH
+HILBERT NUMERATOR == alternating Betti sum through weight 26 : True
+script sha256 b4693b3435add95f03a06c6dfc670b9784069a0c1096fff923791ccaca015d33
+done in 77.6 s

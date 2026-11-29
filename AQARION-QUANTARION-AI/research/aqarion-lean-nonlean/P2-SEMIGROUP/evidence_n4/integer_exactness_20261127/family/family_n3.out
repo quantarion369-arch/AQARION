@@ -1,0 +1,22 @@
+n = 3 generators = 8 dim = 4 weights = [1]
+relations hold: True
+facets computed: 6 formula facets: 6 SAME: True
+heights in {0,1}: True each facet has {4} generators at height 1; CAP = 4
+NORMALITY (parallelepiped check): subsets 58 max det 2 points outside S: 0 -> NORMAL
+NONFREE: orbit reps 50 points 136 unresolved 0 time 0.1
+Betti by (degree,weight): {(0, 0): 1, (1, 2): 9, (2, 3): 16, (3, 4): 9, (4, 6): 1}
+totals by degree: {0: 1, 1: 9, 2: 16, 3: 9, 4: 1} sum 36 alternating 0
+duality symmetric: True top cell 1
+CELL FORMULA vs computed (degrees <=3 and >=codim-3): MATCH
+HILBERT NUMERATOR == alternating Betti sum through weight 12 : True
+profile weight bound (Phi*CAP): 16
+  w 0 new 1 total 1
+  w 5 new 208 total 433
+  w 10 new 0 total 1225
+  w 15 new 0 total 1225
+  w 16 new 0 total 1225
+PROFILES: 1225 last weight with a new profile: 8 (bound 16 )
+non-cone profiles: 62 with homology: 24 with a free coordinate and homology: 0 unresolved: 0 time 2.5
+COMPLETE-BETTI CERTIFICATE (needs NORMAL and free-coordinate homology 0 and unresolved 0): True
+script sha256 b4693b3435add95f03a06c6dfc670b9784069a0c1096fff923791ccaca015d33
+done in 2.7 s
