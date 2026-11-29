@@ -22,3 +22,14 @@ generate the same ideal; both complexes are homogeneous and minimal, with identi
 modules. Hence they are isomorphic as minimal resolutions over QQ.
 Not shown here: matrix-level identity over ZZ, any n other than 4, Lean formalization,
 chain-level self-duality, novelty. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
+
+## Addendum 2 (2026-11-29): status of delta14.out and the second-system item
+- delta14.out is SUPERSEDED. Its last line uses the older format (a single "nonzero" count); the
+  current p2_delta.py prints per-field counts (nonzero_Q, nonzero_F2, nonzero_F3, nonzero_F5).
+  Do not cite delta14.out as characteristic-independence evidence. The torsion-corrected run
+  is delta12_torsionfix_*.out (weight 12). No corrected run to weight 14 is recorded.
+- stageB14.out was empty (nohup banner only): no Stage B weight-14 result exists.
+- Open item "second system" is partly addressed: the 14 Nov Macaulay2 run (rational homology,
+  integral positive homology, endpoint equality) is on a complex isomorphic over QQ to
+  resolution_n4.json (see the cross-check addendum). Transfer of the ZZ statements to
+  resolution_n4.json is NOT established, since the comparison was made over QQ only.
