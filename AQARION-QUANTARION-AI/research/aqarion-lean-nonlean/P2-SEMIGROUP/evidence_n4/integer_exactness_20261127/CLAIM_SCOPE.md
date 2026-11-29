@@ -33,3 +33,10 @@ chain-level self-duality, novelty. Governance unchanged: FROZEN / EXACT / NO PRO
   integral positive homology, endpoint equality) is on a complex isomorphic over QQ to
   resolution_n4.json (see the cross-check addendum). Transfer of the ZZ statements to
   resolution_n4.json is NOT established, since the comparison was made over QQ only.
+
+## Addendum 3 (2026-11-29): ZZ ideal equality
+Script: p2_idealcmp_zz.py; output: idealcmp_zz.out.
+Over ZZ (lattice membership degree by degree): the 14 first-differential generators of resolution_n4.json and of
+AQARION-complete-complex-20261114T163933580791Z.json generate the same ideal in ZZ[x] (14/14 in both directions).
+Not shown: a comparison map with unimodular constant part, hence NO transfer of the Macaulay2 ZZ-exactness
+result to resolution_n4.json. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
