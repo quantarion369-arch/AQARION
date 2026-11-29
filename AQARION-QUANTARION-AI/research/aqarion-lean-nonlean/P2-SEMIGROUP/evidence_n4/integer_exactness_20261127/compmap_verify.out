@@ -1,0 +1,39 @@
+D1 sizes old/new: 14 14
+D1 homogeneous old/new: True True
+no constant terms old/new: True True
+old gens in new ideal: 14 / 14
+new gens in old ideal: 14 / 14
+stage 1 lifted
+stage 2 lifted
+stage 3 lifted
+stage 4 lifted
+stage 5 lifted
+i=0: 1 degrees, non-unimodular blocks: 0 []
+i=1: 11 degrees, non-unimodular blocks: 0 []
+i=2: 15 degrees, non-unimodular blocks: 0 []
+i=3: 15 degrees, non-unimodular blocks: 0 []
+i=4: 11 degrees, non-unimodular blocks: 0 []
+i=5: 1 degrees, non-unimodular blocks: 0 []
+RESULT: unimodular comparison map; complexes isomorphic over ZZ[x]
+candidate resolution_n4.json c541b648ad707a413244f5b891263a44da5fe02b19c9ba88222254a0490aa76f
+reference AQARION-complete-complex-20261114T163933580791Z.json 1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0
+PASS candidate hash starts c541b648
+PASS reference hash starts 1a9f2286
+PASS lifting program reported success
+PASS chain map D^G_1*Phi_1 == Phi_0*D^F_1
+PASS chain map D^G_2*Phi_2 == Phi_1*D^F_2
+PASS chain map D^G_3*Phi_3 == Phi_2*D^F_3
+PASS chain map D^G_4*Phi_4 == Phi_3*D^F_4
+PASS chain map D^G_5*Phi_5 == Phi_4*D^F_5
+PASS D^F_1*D^F_2 == 0
+PASS D^G_1*D^G_2 == 0
+PASS D^F_2*D^F_3 == 0
+PASS D^G_2*D^G_3 == 0
+PASS D^F_3*D^F_4 == 0
+PASS D^G_3*D^G_4 == 0
+PASS D^F_4*D^F_5 == 0
+PASS D^G_4*D^G_5 == 0
+PASS Phi homogeneous (multidegree-preserving)
+PASS all 54 constant blocks have determinant +-1
+certificate sha256: 665cb18dfff703e1df8f0a179882eca708d8e46677db011b52698af02afb9927
+CERTIFIED: unimodular chain isomorphism candidate -> reference over ZZ[x]

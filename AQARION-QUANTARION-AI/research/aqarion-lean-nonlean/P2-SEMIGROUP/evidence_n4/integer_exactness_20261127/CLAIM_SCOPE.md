@@ -40,3 +40,17 @@ Over ZZ (lattice membership degree by degree): the 14 first-differential generat
 AQARION-complete-complex-20261114T163933580791Z.json generate the same ideal in ZZ[x] (14/14 in both directions).
 Not shown: a comparison map with unimodular constant part, hence NO transfer of the Macaulay2 ZZ-exactness
 result to resolution_n4.json. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
+
+## Addendum 4 (2026-11-29): comparison map over ZZ
+Scripts: p2_compmap.py (lifting), p2_compmap_verify.py (independent verification and certificate).
+Outputs: compmap.out, compmap_verify.out, compmap_cert.json (sha256 665cb18dfff703e1df8f0a179882eca708d8e46677db011b52698af02afb9927).
+Result: a chain map from resolution_n4.json (sha256 c541b648ad707a413244f5b891263a44da5fe02b19c9ba88222254a0490aa76f)
+to AQARION-complete-complex-20261114T163933580791Z.json (sha256 1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0)
+was constructed over ZZ, lifting the identity on the quotient. The chain-map identities were verified by full polynomial-matrix
+products from the raw files; both complexes square to zero; the map preserves multidegree; all 54 constant blocks have
+determinant +-1. Hence the two complexes are chain-isomorphic over ZZ[x].
+Consequence (conditional): exactness of resolution_n4.json over ZZ follows from exactness of the reference complex over ZZ,
+which rests on the preserved 14-17 Nov Macaulay2 record (its status files state mathematics_rerun=false). That record was
+not rerun here.
+Not established: any n other than 4, the argument steps listed above as not machine-checked, independent review, Lean
+formalization, novelty. Governance unchanged: FROZEN / EXACT / NO PROMOTION.

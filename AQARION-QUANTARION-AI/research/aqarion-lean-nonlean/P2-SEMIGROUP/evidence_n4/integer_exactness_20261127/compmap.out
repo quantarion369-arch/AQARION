@@ -1,0 +1,17 @@
+D1 sizes old/new: 14 14
+D1 homogeneous old/new: True True
+no constant terms old/new: True True
+old gens in new ideal: 14 / 14
+new gens in old ideal: 14 / 14
+stage 1 lifted
+stage 2 lifted
+stage 3 lifted
+stage 4 lifted
+stage 5 lifted
+i=0: 1 degrees, non-unimodular blocks: 0 []
+i=1: 11 degrees, non-unimodular blocks: 0 []
+i=2: 15 degrees, non-unimodular blocks: 0 []
+i=3: 15 degrees, non-unimodular blocks: 0 []
+i=4: 11 degrees, non-unimodular blocks: 0 []
+i=5: 1 degrees, non-unimodular blocks: 0 []
+RESULT: unimodular comparison map; complexes isomorphic over ZZ[x]
