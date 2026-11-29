@@ -13,3 +13,12 @@ n=3 and n=4: normality (parallelepiped), full profile enumeration to the weight 
 n=5: normality checked; Betti 1,20,64,90,64,20,1 computed for multidegrees with small heights only; Hilbert numerator matches; NO completeness certificate.
 n=6 (sandbox only, not on device): 1,27,105,189,189,105,27,1; exploratory.
 Cell formulas and totals (n-1)2^(n+1)+4 are fitted patterns, not theorems.
+
+## Cross-check against the 14 Nov Macaulay2-checked complex (added 2026-11-29)
+Script: p2_idealcmp.py; output: idealcmp.out.
+Result over QQ only: the 14 first-differential generators of resolution_n4.json and of
+AQARION-complete-complex-20261114T163933580791Z.json (sha256 1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0)
+generate the same ideal; both complexes are homogeneous and minimal, with identical graded free
+modules. Hence they are isomorphic as minimal resolutions over QQ.
+Not shown here: matrix-level identity over ZZ, any n other than 4, Lean formalization,
+chain-level self-duality, novelty. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
