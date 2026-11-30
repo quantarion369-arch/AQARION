@@ -1,0 +1,5 @@
+Hochster table identical over F_2 and F_32003: True
+distinct multidegrees per homological degree: [1, 11, 15, 15, 11, 1] sum 54 | Betti totals: [1, 14, 35, 35, 14, 1]
+F (resolution_n4.json) generator degrees vs Hochster table: MATCH
+G (frozen export) generator degrees vs Hochster table: MATCH
+ALL PASS
