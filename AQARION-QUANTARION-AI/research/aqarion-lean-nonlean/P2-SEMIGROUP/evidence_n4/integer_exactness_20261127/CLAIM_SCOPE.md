@@ -62,3 +62,11 @@ Independent multigraded Betti table via squarefree divisor complexes (Hochster-t
 The generator multidegrees of resolution_n4.json and of the reference complex (sha256 1a9f2286...) both match this table exactly.
 This is a necessary condition for exactness over those two fields, within the weight range scanned by the script; it is not a proof
 and adds no integral claim. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
+
+## Addendum 5 (2026-11-30): degree cross-check
+Script: degree_cross_check.py (run as: python3 degree_cross_check.py ../resolution_n4.json <path to reference complex>); output: degree_cross_check.out.
+Independent multigraded Betti table via squarefree divisor complexes (Hochster-type formula), identical over F_2 and F_32003:
+54 distinct multidegrees, per homological degree [1,11,15,15,11,1], Betti totals [1,14,35,35,14,1].
+The generator multidegrees of resolution_n4.json and of the reference complex (sha256 1a9f2286...) both match this table exactly.
+This is a necessary condition for exactness over those two fields, within the weight range scanned by the script; it is not a proof
+and adds no integral claim. Governance unchanged: FROZEN / EXACT / NO PROMOTION.
