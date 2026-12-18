@@ -1,0 +1,2 @@
+PYTHON_RC=0
+TEE_RC=0

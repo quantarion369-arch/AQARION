@@ -1,0 +1,191 @@
+{
+  "status": "SCOPED_CHECKS_PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "inputs": [
+    {
+      "path": "/data/data/com.termux/files/home/AQARION_P2_D2_INLINE_ank8ggn6/D2_n3.json",
+      "sha256": "dc23796f7b424c9ed17158457945d4a5d960ad50e798a75685aa5bb8d67d6130",
+      "manifest_sha256": "75b721562ab20c2d1a8c2df9c180808ad3d5339017eef2278e090caa36f97a54",
+      "local_manifest_match": true
+    },
+    {
+      "path": "/data/data/com.termux/files/home/AQARION_P2_D3_N3_hyatqR/D3_n3_degree4_QQ.json",
+      "sha256": "3400affee172d192a7b854087a672778bf77155ee5be56e4e9f6d60b479d0e31",
+      "manifest_sha256": "2d72a1bf4bb37109021ff643c19f17c0e00fe14b7879552cadd1b61fb4546809",
+      "local_manifest_match": true
+    },
+    {
+      "path": "/data/data/com.termux/files/home/AQARION_P2_D4_N3_DEG6_dfeDol/D4_n3_degree6_candidates.json",
+      "sha256": "283f4cb5e8af029894de5b132ea65532f6da9a66165defac60dd789ebcff0604",
+      "manifest_sha256": "9b865fa6dc11e21d9e3a12da8e4858b2f38cdf55a1333e2536e5c85aea3c85b6",
+      "local_manifest_match": true
+    }
+  ],
+  "checks": {
+    "basis_label_linkage": true,
+    "D1_D2": {
+      "columns_checked": 16,
+      "zero_over_Z": true
+    },
+    "D2_D3": {
+      "columns_checked": 9,
+      "zero_over_Z": true
+    },
+    "D3_D4": {
+      "columns_checked": 1,
+      "zero_over_Z": true
+    },
+    "saved_D4_entry_ideal_equals_I": true,
+    "D4_coefficient_gcd": 1,
+    "D3_unit_coordinate_minor": {
+      "status": "VERIFIED",
+      "determinant": 1,
+      "selected_rows_in_column_order": [
+        {
+          "column": 0,
+          "D2_coordinate": 0,
+          "monomial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 1,
+          "D2_coordinate": 1,
+          "monomial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 2,
+          "D2_coordinate": 0,
+          "monomial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 3,
+          "D2_coordinate": 2,
+          "monomial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 4,
+          "D2_coordinate": 1,
+          "monomial": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 5,
+          "D2_coordinate": 3,
+          "monomial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 6,
+          "D2_coordinate": 0,
+          "monomial": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 7,
+          "D2_coordinate": 4,
+          "monomial": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "diagonal_entry": 1
+        },
+        {
+          "column": 8,
+          "D2_coordinate": 2,
+          "monomial": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "diagonal_entry": 1
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Manifest checks establish local consistency, not historical authentication.",
+    "No global exactness, uniform Betti theorem, or regularity proof is certified.",
+    "No large strand rank or kernel extraction is performed."
+  ],
+  "D3_candidates": [
+    "D3_n3_degree4_QQ.json"
+  ],
+  "verifier_sha256": "74b2d40e06e9d8d4827694fcdc0facc1be51ff2b9adea979d9c7bfb66bbc9ecb"
+}

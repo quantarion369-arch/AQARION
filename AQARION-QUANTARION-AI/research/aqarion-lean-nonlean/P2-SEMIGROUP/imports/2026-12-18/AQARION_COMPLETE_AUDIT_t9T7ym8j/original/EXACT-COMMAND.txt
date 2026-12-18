@@ -1,0 +1,2 @@
+NEW RUNNER: not the missing historical runner.
+COMMAND: proot-distro login aqarion-m2 --bind WORKSPACE:/work -- /bin/bash /work/RUN_N6_CHECKS.sh

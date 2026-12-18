@@ -1,0 +1,1341 @@
+{
+  "n": 6,
+  "columns": [
+    {
+      "label": "R_1_2",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_1_2",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "R_1_3",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_1_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "R_1_4",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_1_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "R_1_5",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_1_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "R_2_1",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_2_1",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "R_2_3",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_2_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "R_2_4",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_2_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "R_2_5",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_2_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "R_3_1",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_3_1",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "R_3_2",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_3_2",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "R_3_4",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_3_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "R_3_5",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_3_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "R_4_1",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_4_1",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "R_4_2",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_4_2",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "R_4_3",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_4_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "R_4_5",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_4_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "R_5_1",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_5_1",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "R_5_2",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_5_2",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "R_5_3",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_5_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "R_5_4",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_5_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "R_6_1",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_6_1",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "R_6_2",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_6_2",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "R_6_3",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_6_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "R_6_4",
+      "family": "R",
+      "degree": 10,
+      "marker_coordinate": "V_6_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RA1_1_2_3",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_2_3",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_3",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_2_3",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RE2_1_2_3",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_3",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE3_1_2_3",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_2_3",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_2",
+      "marker_variable": "b3"
+    },
+    {
+      "label": "RA1_1_2_4",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_2_4",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_2_4",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_4",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RE2_1_2_4",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE3_1_2_4",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_4",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_2_4",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_2",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "RA1_1_2_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_2_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_2_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_5",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RE2_1_2_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_1_2_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_5",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_2_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_2",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_1_2_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_2_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_2_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_6",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RE2_1_2_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_2_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_1_2_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_2_6",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_2_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_2",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_1_3_4",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_3_4",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_3_4",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_4",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_1_3_4",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE3_1_3_4",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_4",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_3_4",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_3",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "RA1_1_3_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_3_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_3_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_5",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_1_3_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_1_3_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_5",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_3_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_3",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_1_3_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_3_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_3_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_6",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_1_3_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_3_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_1_3_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_3_6",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_3_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_3",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_1_4_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_4_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_4_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_5",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_1_4_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_4_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_1_4_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_5",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_4_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_1_4_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_4_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_4_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_6",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_1_4_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_4_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_1_4_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_4_6",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_4_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_1_5_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_1_5_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_1_5_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_1_5_6",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE2_1_5_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_1_5_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_1_5_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_1_5_6",
+      "marker_variable": "e1"
+    },
+    {
+      "label": "RB_1_5_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_1_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_2_3_4",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_3_4",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_4",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_3_4",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_4",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_2_3_4",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_4",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE3_2_3_4",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_4",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_3_4",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_3",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "RA1_2_3_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_3_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_3_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_5",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_2_3_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_2_3_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_5",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_3_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_3",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_2_3_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_3_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_3_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_6",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RE2_2_3_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_3_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_2_3_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_3_6",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_3_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_3",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_2_4_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_4_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_4_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_5",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_2_4_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_4_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_2_4_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_5",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_4_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_2_4_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_4_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_4_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_6",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_2_4_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_4_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_2_4_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_4_6",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_4_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_2_5_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_2_5_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_2_5_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_2_5_6",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE2_2_5_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_2_5_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_2_5_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_2_5_6",
+      "marker_variable": "e2"
+    },
+    {
+      "label": "RB_2_5_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_2_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_3_4_5",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_3_4_5",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_4_5",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_3_4_5",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_5",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_3_4_5",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_4_5",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE3_3_4_5",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_5",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RB_3_4_5",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_3_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "RA1_3_4_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_3_4_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_4_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_3_4_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_6",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RE2_3_4_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_4_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_3_4_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_3_4_6",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RB_3_4_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_3_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_3_5_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_3_5_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_3_5_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_3_5_6",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE2_3_5_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_3_5_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_3_5_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_3_5_6",
+      "marker_variable": "e3"
+    },
+    {
+      "label": "RB_3_5_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_3_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "RA1_4_5_6",
+      "family": "RA1",
+      "degree": 13,
+      "marker_coordinate": "T1_4_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RA2_4_5_6",
+      "family": "RA2",
+      "degree": 13,
+      "marker_coordinate": "T2_4_5_6",
+      "marker_variable": "a"
+    },
+    {
+      "label": "RE1_4_5_6",
+      "family": "RE1",
+      "degree": 13,
+      "marker_coordinate": "T1_4_5_6",
+      "marker_variable": "e5"
+    },
+    {
+      "label": "RE2_4_5_6",
+      "family": "RE2",
+      "degree": 13,
+      "marker_coordinate": "T2_4_5_6",
+      "marker_variable": "e6"
+    },
+    {
+      "label": "RE3_4_5_6",
+      "family": "RE3",
+      "degree": 13,
+      "marker_coordinate": "T1_4_5_6",
+      "marker_variable": "e4"
+    },
+    {
+      "label": "RB_4_5_6",
+      "family": "RB",
+      "degree": 13,
+      "marker_coordinate": "V_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q1_1_2_3_4",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q2_1_2_3_4",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_3",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q3_1_2_3_4",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_4",
+      "marker_variable": "b3"
+    },
+    {
+      "label": "Q1_1_2_3_5",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q2_1_2_3_5",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_3",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q3_1_2_3_5",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_5",
+      "marker_variable": "b3"
+    },
+    {
+      "label": "Q1_1_2_3_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_3",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_2_3_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_3",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_2_3_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_6",
+      "marker_variable": "b3"
+    },
+    {
+      "label": "Q1_1_2_4_5",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q2_1_2_4_5",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q3_1_2_4_5",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_5",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_1_2_4_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_2_4_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_2_4_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_6",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_1_2_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_2_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_2_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_2_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_2_6",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q1_1_3_4_5",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_3_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q2_1_3_4_5",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q3_1_3_4_5",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_5",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_1_3_4_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_3_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_3_4_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_3_4_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_6",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_1_3_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_3_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_3_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_3_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_3_6",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q1_1_4_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_1_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_1_4_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_1_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_1_4_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_1_4_6",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q1_2_3_4_5",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_2_3_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q2_2_3_4_5",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_4",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q3_2_3_4_5",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_5",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_2_3_4_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_2_3_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_2_3_4_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_4",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_2_3_4_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_6",
+      "marker_variable": "b4"
+    },
+    {
+      "label": "Q1_2_3_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_2_3_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_2_3_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_2_3_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_2_3_6",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q1_2_4_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_2_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_2_4_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_2_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_2_4_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_2_4_6",
+      "marker_variable": "b5"
+    },
+    {
+      "label": "Q1_3_4_5_6",
+      "family": "Q1",
+      "degree": 16,
+      "marker_coordinate": "T1_3_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q2_3_4_5_6",
+      "family": "Q2",
+      "degree": 16,
+      "marker_coordinate": "T2_3_4_5",
+      "marker_variable": "b6"
+    },
+    {
+      "label": "Q3_3_4_5_6",
+      "family": "Q3",
+      "degree": 16,
+      "marker_coordinate": "T2_3_4_6",
+      "marker_variable": "b5"
+    }
+  ],
+  "family_counts": {
+    "R": 24,
+    "RA1": 20,
+    "RA2": 20,
+    "RE1": 20,
+    "RE2": 20,
+    "RE3": 20,
+    "RB": 20,
+    "Q1": 15,
+    "Q2": 15,
+    "Q3": 15
+  },
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

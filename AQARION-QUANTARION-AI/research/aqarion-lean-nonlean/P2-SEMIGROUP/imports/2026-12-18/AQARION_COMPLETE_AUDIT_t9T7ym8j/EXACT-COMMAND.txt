@@ -1,0 +1,4 @@
+WORK=/data/data/com.termux/files/home/AQARION_COMPLETE_AUDIT_t9T7ym8j
+ORIGINAL=/data/data/com.termux/files/home/aqarion-n6-schreyer-ISXbzvBx
+EXPLICIT=/data/data/com.termux/files/home/AQARION_N6_D3_VERIFY_4NcTj4bG
+COMMAND=proot-distro login aqarion-m2 --bind WORK:/work -- /bin/bash -lc "cd /work && python3 -u run_m2.py"

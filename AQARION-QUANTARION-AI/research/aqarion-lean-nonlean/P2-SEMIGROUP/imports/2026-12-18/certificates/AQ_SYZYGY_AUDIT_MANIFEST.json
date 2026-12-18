@@ -1,0 +1,21 @@
+{
+  "arithmetic": "exact sparse integer polynomials",
+  "parameters": [
+    5,
+    6
+  ],
+  "program": "AQ_SYZYGY_TERMUX.py",
+  "python": "3.13.13",
+  "results": [
+    {
+      "n": 5,
+      "status": "PASS"
+    },
+    {
+      "n": 6,
+      "status": "PASS"
+    }
+  ],
+  "scope": "composition and auxiliary identity checks only",
+  "utc": "2026-11-18T04:29:50.418383+00:00"
+}

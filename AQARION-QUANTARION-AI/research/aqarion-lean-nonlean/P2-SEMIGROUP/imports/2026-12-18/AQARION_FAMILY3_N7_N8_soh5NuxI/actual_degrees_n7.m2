@@ -1,0 +1,1 @@
+column1Degrees = column2Degrees = column3Degrees = 
