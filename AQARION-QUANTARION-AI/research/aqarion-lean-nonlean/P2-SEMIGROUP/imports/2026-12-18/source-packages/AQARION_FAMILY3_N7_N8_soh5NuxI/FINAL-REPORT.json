@@ -1,0 +1,28 @@
+{
+  "computation_status": "COMPLETE",
+  "checks": [
+    {
+      "n": 7,
+      "computation_completed": true,
+      "third_stage_prediction": "MATCH",
+      "returncodes": {
+        "M2_OR_TIMEOUT_RC": 0,
+        "TEE_RC": 0
+      }
+    },
+    {
+      "n": 8,
+      "computation_completed": true,
+      "third_stage_prediction": "MATCH",
+      "returncodes": {
+        "M2_OR_TIMEOUT_RC": 0,
+        "TEE_RC": 0
+      }
+    }
+  ],
+  "original_fam_6_unchanged": true,
+  "coefficient_field": "See COEFFICIENT_RING and CHARACTERISTIC in logs",
+  "uniform_third_Betti_formula": "NOT PROVED",
+  "explicit_candidate_generation_at_n7_n8": "NOT TESTED",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

@@ -1,0 +1,3 @@
+SOURCE=/data/data/com.termux/files/home/aqarion-independent-check-ysyh_t1d/fam_6.m2
+WORK=/data/data/com.termux/files/home/AQARION_FAMILY3_N7_N8_soh5NuxI
+COMMAND=proot-distro login aqarion-m2 --bind WORK:/work -- /bin/bash /work/RUN_CHECKS.sh

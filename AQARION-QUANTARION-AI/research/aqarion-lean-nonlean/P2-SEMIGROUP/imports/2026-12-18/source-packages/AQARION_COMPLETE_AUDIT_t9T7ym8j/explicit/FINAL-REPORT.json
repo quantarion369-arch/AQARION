@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "n": 6,
+  "checks": [
+    {
+      "field": "QQ",
+      "status": "PASS"
+    },
+    {
+      "field": "F2",
+      "status": "PASS"
+    }
+  ],
+  "original_source_files_and_manifest_unchanged": true,
+  "candidate_columns": 189,
+  "degrees": {
+    "10": 24,
+    "13": 120,
+    "16": 45
+  },
+  "degree_16_families": {
+    "Q1": 15,
+    "Q2": 15,
+    "Q3": 15
+  },
+  "scope": "If PASS: saved-matrix replay, exact formula comparison, candidate identities, marker rank, both reconstruction witnesses, direct kernel equality, and minimality over QQ and F2.",
+  "uniform_third_stage_generation": "OPEN",
+  "full_resolution": "OPEN",
+  "Lean": "OPEN",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

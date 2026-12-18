@@ -1,0 +1,60 @@
+{
+  "n": 6,
+  "status": "PASS",
+  "D1_columns": 27,
+  "D2_columns": 105,
+  "D3_columns": 189,
+  "D1_D2": "EXACT_ZERO_OVER_ZZ",
+  "D2_D3": "EXACT_ZERO_OVER_ZZ",
+  "Lambda": "PASS_ALL_DISTINCT_ORDERED_PAIRS",
+  "X": "PASS_ALL_DISTINCT_ORDERED_PAIRS",
+  "homogeneity": "PASS",
+  "ordinary_orders": "D1>=2, D2>=1, D3>=1",
+  "families": {
+    "R": 24,
+    "RA1": 20,
+    "RA2": 20,
+    "RE1": 20,
+    "RE2": 20,
+    "RE3": 20,
+    "RB": 20,
+    "Q1": 15,
+    "Q2": 15,
+    "Q3": 15
+  },
+  "D2_degrees": {
+    "6": 5,
+    "9": 60,
+    "12": 40
+  },
+  "D3_degrees": {
+    "10": 24,
+    "13": 120,
+    "16": 45
+  },
+  "certificates": {
+    "D1": {
+      "size": 27,
+      "determinant": 1,
+      "overlaps": 0,
+      "status": "PASS"
+    },
+    "D2": {
+      "size": 105,
+      "determinant": 1,
+      "overlaps": 0,
+      "status": "PASS"
+    },
+    "D3": {
+      "size": 189,
+      "determinant": 1,
+      "overlaps": 20,
+      "status": "PASS"
+    }
+  },
+  "seconds": 0.34,
+  "scope": "Finite exact composition and integer-minor audit",
+  "kernel_equality": "NOT_COMPUTED",
+  "Betti_formulas": "NOT_PROVED_BY_THIS_SCRIPT",
+  "uniformity": "NOT_FORMALLY_CERTIFIED"
+}

@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "source_sha256": "4febdeb0746eacc6f1615104a6bdc0ea680c51bd7e6d80c852a50af1163a0da3",
+  "python": "3.13.13",
+  "platform": "Android-14-aarch64-64bit-ELF",
+  "elapsed_seconds": 6.854,
+  "results": [
+    {
+      "suite": "all_maps_all_nonempty_indicator_dictionaries",
+      "n": 1,
+      "cases": 1,
+      "singleton_formula_checks": 1
+    },
+    {
+      "suite": "all_maps_all_nonempty_indicator_dictionaries",
+      "n": 2,
+      "cases": 12,
+      "singleton_formula_checks": 8
+    },
+    {
+      "suite": "all_maps_all_nonempty_indicator_dictionaries",
+      "n": 3,
+      "cases": 189,
+      "singleton_formula_checks": 81
+    },
+    {
+      "suite": "all_maps_all_nonempty_indicator_dictionaries",
+      "n": 4,
+      "cases": 3840,
+      "singleton_formula_checks": 1024
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 1,
+      "cases": 1
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 2,
+      "cases": 6
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 3,
+      "cases": 21
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 4,
+      "cases": 60
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 5,
+      "cases": 155
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 6,
+      "cases": 378
+    },
+    {
+      "suite": "cycle_chain_all_nonempty_indicator_dictionaries",
+      "n": 7,
+      "cases": 889
+    }
+  ],
+  "total_dictionary_cases": 5552,
+  "scope": [
+    "Exact rational column elimination cross-checked by integer row elimination",
+    "Single-cycle single-chain final-dimension formula, all tested dictionaries",
+    "Full growth profiles computed, not a closed-form profile theorem",
+    "No original receipts read or modified",
+    "No novelty, Lean, memory-realization, or general branching multi-indicator classification certified"
+  ]
+}

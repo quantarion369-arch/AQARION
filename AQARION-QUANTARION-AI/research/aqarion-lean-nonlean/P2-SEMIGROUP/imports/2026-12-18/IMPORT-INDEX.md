@@ -1,16 +1,18 @@
-# P2 non-Lean research evidence import
+# P2 Semigroup Research Import
 
-Imported 2026-12-18 from the Termux research workspace.
+Date: 2026-12-18
 
-This import preserves original package directory names, source files,
-logs, JSON certificates, CSV datasets, Macaulay2 inputs, and manifests.
+Maintainer: James Aaron
+Contact: quantarion369@gmail.com
 
-The packages are computational research evidence, not automatic proofs
-of the mathematical claims they investigate.
+## Organization
 
-Duplicate N3 degree-5 and N5 transfer runs were represented by their
-more complete package copies. Duplicate next-syzygy controller logs
-were excluded.
+- `source-packages/` preserves original research package directories.
+- `certificates/` contains standalone mathematical certificates.
+- `SHA256SUMS.txt` records the imported file contents.
 
-Lean formalization source and Lean compilation receipts belong in
-AQARION-LEAN, not in this import.
+Original package names are retained for provenance.
+
+Computational evidence is not presented as a mathematical proof.
+Open problems are not presented as established results.
+Lean source and Lean-specific compilation evidence belong in AQARION-LEAN.
