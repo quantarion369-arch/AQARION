@@ -1,0 +1,7 @@
+AQ_FDDS007_INDEPENDENT_WITNESS_PASS
+T=(0,0,1)
+labels=(0,1,0)
+chi_K=lambda^3-lambda^2
+chi_C=lambda^2-lambda/2-1/2
+division_remainder=-3lambda/4-1/4
+forward_invariant=False
