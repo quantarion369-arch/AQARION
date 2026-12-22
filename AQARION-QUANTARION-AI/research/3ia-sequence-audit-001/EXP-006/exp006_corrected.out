@@ -1,0 +1,57 @@
+AQARION_EXP006
+python: 3.13.13
+platform: Android-14-aarch64-64bit-ELF
+observed: (8, 13, 8, 5, 13, 8)
+fixed_multiset_permutations: 60
+statistic: linear adjacent modular squared-distance energy
+
+modulus: 5
+observed_energy: 8
+equal_energy: 40 / 60
+lower_or_equal: 60 / 60
+higher_or_equal: 40 / 60
+full_distribution: [(4, 20), (8, 40)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+modulus: 8
+observed_energy: 36
+equal_energy: 12 / 60
+lower_or_equal: 54 / 60
+higher_or_equal: 18 / 60
+full_distribution: [(9, 6), (18, 12), (27, 24), (36, 12), (45, 6)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+modulus: 13
+observed_energy: 109
+equal_energy: 6 / 60
+lower_or_equal: 60 / 60
+higher_or_equal: 6 / 60
+full_distribution: [(34, 4), (43, 4), (50, 2), (59, 10), (68, 4), (75, 4), (84, 16), (93, 4), (100, 6), (109, 6)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+modulus: 31
+observed_energy: 148
+equal_energy: 4 / 60
+lower_or_equal: 56 / 60
+higher_or_equal: 8 / 60
+full_distribution: [(34, 2), (43, 4), (59, 4), (68, 4), (73, 2), (84, 4), (89, 2), (93, 4), (98, 6), (109, 2), (114, 2), (123, 12), (139, 4), (148, 4), (153, 2), (178, 2)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+modulus: 37
+observed_energy: 148
+equal_energy: 4 / 60
+lower_or_equal: 56 / 60
+higher_or_equal: 8 / 60
+full_distribution: [(34, 2), (43, 4), (59, 4), (68, 4), (73, 2), (84, 4), (89, 2), (93, 4), (98, 6), (109, 2), (114, 2), (123, 12), (139, 4), (148, 4), (153, 2), (178, 2)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+modulus: 55
+observed_energy: 148
+equal_energy: 4 / 60
+lower_or_equal: 56 / 60
+higher_or_equal: 8 / 60
+full_distribution: [(34, 2), (43, 4), (59, 4), (68, 4), (73, 2), (84, 4), (89, 2), (93, 4), (98, 6), (109, 2), (114, 2), (123, 12), (139, 4), (148, 4), (153, 2), (178, 2)]
+FULL_DISTRIBUTION_ASSERTION: PASSED
+
+RESULT: ALL ASSERTIONS PASSED
+script_sha256: 35e9ad134821a4674f3b895270f39afddf485ccb88f63d36a66a84ed40c4e23c

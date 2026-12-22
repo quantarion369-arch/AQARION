@@ -1,0 +1,7 @@
+AQARION_MANIFEST_BUILD
+root: /data/data/com.termux/files/home/AQARION/sequence-investigation
+files_inventoried: 15
+missing_directories: 0
+manifest: /data/data/com.termux/files/home/AQARION/sequence-investigation/MANIFEST.md
+checksums: /data/data/com.termux/files/home/AQARION/sequence-investigation/SHA256SUMS.txt
+RESULT: MANIFEST GENERATED

@@ -1,0 +1,12 @@
+AQARION_EXP007
+python: 3.13.13
+platform: Android-14-aarch64-64bit-ELF
+pool_size: 289
+sequences: 729
+top_k=3 observed_score=3.60 count_ge_observed=313/729 fraction=0.429
+top_k=5 observed_score=5.77 count_ge_observed=279/729 fraction=0.383
+top_k=8 observed_score=8.72 count_ge_observed=289/729 fraction=0.396
+top_k=12 observed_score=12.52 count_ge_observed=249/729 fraction=0.342
+top_k=20 observed_score=19.21 count_ge_observed=223/729 fraction=0.306
+RESULT: ALL ASSERTIONS PASSED
+script_sha256: ff6a021703a19e7a45876f015571a42d143aab23b103f3f212e6e93fd7abbc79
