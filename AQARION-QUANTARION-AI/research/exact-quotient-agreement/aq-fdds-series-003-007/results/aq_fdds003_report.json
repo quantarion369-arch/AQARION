@@ -1,0 +1,102 @@
+{
+  "arithmetic": "exact rational",
+  "experiment": "AQARION_AQ_FDDS_003",
+  "max_n": 4,
+  "platform": "Android-14-aarch64-64bit-ELF",
+  "python": "3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0",
+  "regressions": {
+    "identity_map_example": {
+      "closure_gap": 0,
+      "defect_checks": 4,
+      "interaction_profile": [
+        1,
+        2
+      ],
+      "koopman_dimension": 2,
+      "m": 2,
+      "minimum_interaction_order": 1,
+      "n": 3,
+      "refinement_depth": 0,
+      "stable_dimension": 2
+    },
+    "positive_gap_example": {
+      "closure_gap": 1,
+      "defect_checks": 5,
+      "interaction_profile": [
+        1,
+        3,
+        4
+      ],
+      "koopman_dimension": 3,
+      "m": 2,
+      "minimum_interaction_order": 2,
+      "n": 4,
+      "refinement_depth": 1,
+      "stable_dimension": 4
+    },
+    "zero_gap_example": {
+      "closure_gap": 0,
+      "defect_checks": 4,
+      "interaction_profile": [
+        1,
+        3
+      ],
+      "koopman_dimension": 3,
+      "m": 2,
+      "minimum_interaction_order": 1,
+      "n": 3,
+      "refinement_depth": 1,
+      "stable_dimension": 3
+    }
+  },
+  "status": "PASS",
+  "summary": [
+    {
+      "defect_checks": 2,
+      "maps": 1,
+      "max_gap": 0,
+      "max_interaction_order": 1,
+      "max_refinement_depth": 0,
+      "n": 1,
+      "partitions": 1,
+      "positive_gap_systems": 0,
+      "systems": 1
+    },
+    {
+      "defect_checks": 24,
+      "maps": 4,
+      "max_gap": 0,
+      "max_interaction_order": 1,
+      "max_refinement_depth": 0,
+      "n": 2,
+      "partitions": 2,
+      "positive_gap_systems": 0,
+      "systems": 8
+    },
+    {
+      "defect_checks": 540,
+      "maps": 27,
+      "max_gap": 0,
+      "max_interaction_order": 1,
+      "max_refinement_depth": 1,
+      "n": 3,
+      "partitions": 5,
+      "positive_gap_systems": 0,
+      "systems": 135
+    },
+    {
+      "defect_checks": 19200,
+      "maps": 256,
+      "max_gap": 1,
+      "max_interaction_order": 2,
+      "max_refinement_depth": 2,
+      "n": 4,
+      "partitions": 15,
+      "positive_gap_systems": 72,
+      "systems": 3840
+    }
+  ],
+  "timestamp_utc": "2026-12-22T20:59:43.219556+00:00",
+  "total_defect_checks": 19766,
+  "total_systems": 3984
+}

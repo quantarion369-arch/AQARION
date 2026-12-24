@@ -1,0 +1,92 @@
+{
+  "experiment": "AQ-FDDS-007",
+  "max_n": 4,
+  "arithmetic": "exact rational",
+  "polynomial_order": "ascending powers of lambda",
+  "totals": {
+    "systems": 3984,
+    "forward_invariant": 1836,
+    "non_forward_invariant": 2148,
+    "divisible": 2052,
+    "nondivisible": 1932,
+    "invariant_divisible": 1836,
+    "invariant_nondivisible": 0,
+    "noninvariant_divisible": 216,
+    "noninvariant_nondivisible": 1932
+  },
+  "per_n": [
+    {
+      "n": 1,
+      "systems": 1,
+      "forward_invariant": 1,
+      "non_forward_invariant": 0,
+      "divisible": 1,
+      "nondivisible": 0,
+      "invariant_divisible": 1,
+      "invariant_nondivisible": 0,
+      "noninvariant_divisible": 0,
+      "noninvariant_nondivisible": 0
+    },
+    {
+      "n": 2,
+      "systems": 8,
+      "forward_invariant": 8,
+      "non_forward_invariant": 0,
+      "divisible": 8,
+      "nondivisible": 0,
+      "invariant_divisible": 8,
+      "invariant_nondivisible": 0,
+      "noninvariant_divisible": 0,
+      "noninvariant_nondivisible": 0
+    },
+    {
+      "n": 3,
+      "systems": 135,
+      "forward_invariant": 99,
+      "non_forward_invariant": 36,
+      "divisible": 99,
+      "nondivisible": 36,
+      "invariant_divisible": 99,
+      "invariant_nondivisible": 0,
+      "noninvariant_divisible": 0,
+      "noninvariant_nondivisible": 36
+    },
+    {
+      "n": 4,
+      "systems": 3840,
+      "forward_invariant": 1728,
+      "non_forward_invariant": 2112,
+      "divisible": 1944,
+      "nondivisible": 1896,
+      "invariant_divisible": 1728,
+      "invariant_nondivisible": 0,
+      "noninvariant_divisible": 216,
+      "noninvariant_nondivisible": 1896
+    }
+  ],
+  "first_noninvariant_nondivisible": {
+    "n": 3,
+    "T": [
+      0,
+      0,
+      1
+    ],
+    "labels": [
+      0,
+      1,
+      0
+    ],
+    "full_poly": [
+      "0",
+      "0",
+      "-1",
+      "1"
+    ],
+    "compressed_poly": [
+      "-1/2",
+      "-1/2",
+      "1"
+    ]
+  },
+  "invariant_divisibility_failure": null
+}
