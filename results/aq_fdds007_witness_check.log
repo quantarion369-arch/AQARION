@@ -1,7 +1,6 @@
 AQ_FDDS007_INDEPENDENT_WITNESS_PASS
-T=(0,0,1)
-labels=(0,1,0)
-chi_K=lambda^3-lambda^2
-chi_C=lambda^2-lambda/2-1/2
-division_remainder=-3lambda/4-1/4
-forward_invariant=False
+chi_K ascending = [Fraction(0, 1), Fraction(0, 1), Fraction(-1, 1), Fraction(1, 1)]
+chi_C ascending = [Fraction(-1, 2), Fraction(-1, 2), Fraction(1, 1)]
+quotient ascending = [Fraction(-1, 2), Fraction(1, 1)]
+remainder ascending = [Fraction(-1, 4), Fraction(1, 4)]
+forward_invariant = False
