@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "n": 3,
+  "input_d2_source_sha256": "8aa1b78569bb061b9d06c911a80c349835537e74cb731f75f485f923cfc18bee",
+  "input_d2_matrix_sha256": "dc23796f7b424c9ed17158457945d4a5d960ad50e798a75685aa5bb8d67d6130",
+  "input_d2_manifest_sha256": "75b721562ab20c2d1a8c2df9c180808ad3d5339017eef2278e090caa36f97a54",
+  "source_sha256": "401dc37c8738ada493b481aeb6f0c0f2d84c2957441280c1c5ab547d5be17d3e",
+  "unknowns": 128,
+  "rank_over_QQ": 119,
+  "degree_four_kernel_dimension_over_QQ": 9,
+  "predicted_dimension": 9,
+  "predicted_dimension_matches": true,
+  "integer_compositions_checked": 9,
+  "all_integer_compositions_zero": true,
+  "full_polynomial_kernel_generation": "NOT CHECKED",
+  "integral_kernel_generation": "NOT CHECKED",
+  "all_characteristics_generation": "NOT CHECKED",
+  "python": "3.13.13",
+  "elapsed_seconds": 0.04
+}

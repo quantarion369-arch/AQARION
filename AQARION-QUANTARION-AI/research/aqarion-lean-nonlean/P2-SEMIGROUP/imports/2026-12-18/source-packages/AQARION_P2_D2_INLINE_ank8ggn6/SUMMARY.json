@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "source_sha256": "8aa1b78569bb061b9d06c911a80c349835537e74cb731f75f485f923cfc18bee",
+  "python": "3.13.13",
+  "platform": "Android-14-aarch64-64bit-ELF",
+  "elapsed_seconds": 4.221,
+  "results": [
+    {
+      "n": 3,
+      "rows": 9,
+      "columns": 16,
+      "pair_tests": 36,
+      "status": "PASS"
+    },
+    {
+      "n": 4,
+      "rows": 14,
+      "columns": 35,
+      "pair_tests": 91,
+      "status": "PASS"
+    },
+    {
+      "n": 5,
+      "rows": 20,
+      "columns": 64,
+      "pair_tests": 190,
+      "status": "PASS"
+    },
+    {
+      "n": 6,
+      "rows": 27,
+      "columns": 105,
+      "pair_tests": 351,
+      "status": "PASS"
+    },
+    {
+      "n": 7,
+      "rows": 35,
+      "columns": 160,
+      "pair_tests": 595,
+      "status": "PASS"
+    },
+    {
+      "n": 8,
+      "rows": 44,
+      "columns": 231,
+      "pair_tests": 946,
+      "status": "PASS"
+    },
+    {
+      "n": 9,
+      "rows": 54,
+      "columns": 320,
+      "pair_tests": 1431,
+      "status": "PASS"
+    },
+    {
+      "n": 10,
+      "rows": 65,
+      "columns": 429,
+      "pair_tests": 2080,
+      "status": "PASS"
+    },
+    {
+      "n": 11,
+      "rows": 77,
+      "columns": 560,
+      "pair_tests": 2926,
+      "status": "PASS"
+    },
+    {
+      "n": 12,
+      "rows": 90,
+      "columns": 715,
+      "pair_tests": 4005,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Finite polynomial and monomial-graph checks; uniform lifting uses the written proof; no full resolution or Lean certification"
+}

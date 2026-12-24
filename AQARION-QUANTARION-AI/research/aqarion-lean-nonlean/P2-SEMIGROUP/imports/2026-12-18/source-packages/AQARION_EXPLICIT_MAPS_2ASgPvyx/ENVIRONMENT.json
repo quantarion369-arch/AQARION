@@ -1,0 +1,13 @@
+{
+  "python": "3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0",
+  "platform": "Android-14-aarch64-64bit-ELF",
+  "dependencies": "Python standard library only",
+  "requested_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

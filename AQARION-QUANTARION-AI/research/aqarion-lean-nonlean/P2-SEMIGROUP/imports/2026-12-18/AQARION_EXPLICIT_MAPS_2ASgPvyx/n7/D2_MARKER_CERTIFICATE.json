@@ -1,0 +1,2260 @@
+{
+  "n": 7,
+  "stage": "D2",
+  "ring": "ZZ",
+  "dimension": 160,
+  "column_order": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "V1_2",
+    "W1_2",
+    "V1_3",
+    "W1_3",
+    "V1_4",
+    "W1_4",
+    "V1_5",
+    "W1_5",
+    "V1_6",
+    "W1_6",
+    "V1_7",
+    "W1_7",
+    "V2_1",
+    "W2_1",
+    "V2_3",
+    "W2_3",
+    "V2_4",
+    "W2_4",
+    "V2_5",
+    "W2_5",
+    "V2_6",
+    "W2_6",
+    "V2_7",
+    "W2_7",
+    "V3_1",
+    "W3_1",
+    "V3_2",
+    "W3_2",
+    "V3_4",
+    "W3_4",
+    "V3_5",
+    "W3_5",
+    "V3_6",
+    "W3_6",
+    "V3_7",
+    "W3_7",
+    "V4_1",
+    "W4_1",
+    "V4_2",
+    "W4_2",
+    "V4_3",
+    "W4_3",
+    "V4_5",
+    "W4_5",
+    "V4_6",
+    "W4_6",
+    "V4_7",
+    "W4_7",
+    "V5_1",
+    "W5_1",
+    "V5_2",
+    "W5_2",
+    "V5_3",
+    "W5_3",
+    "V5_4",
+    "W5_4",
+    "V5_6",
+    "W5_6",
+    "V5_7",
+    "W5_7",
+    "V6_1",
+    "W6_1",
+    "V6_2",
+    "W6_2",
+    "V6_3",
+    "W6_3",
+    "V6_4",
+    "W6_4",
+    "V6_5",
+    "W6_5",
+    "V6_7",
+    "W6_7",
+    "V7_1",
+    "W7_1",
+    "V7_2",
+    "W7_2",
+    "V7_3",
+    "W7_3",
+    "V7_4",
+    "W7_4",
+    "V7_5",
+    "W7_5",
+    "V7_6",
+    "W7_6",
+    "T1_1_2_3",
+    "T2_1_2_3",
+    "T1_1_2_4",
+    "T2_1_2_4",
+    "T1_1_2_5",
+    "T2_1_2_5",
+    "T1_1_2_6",
+    "T2_1_2_6",
+    "T1_1_2_7",
+    "T2_1_2_7",
+    "T1_1_3_4",
+    "T2_1_3_4",
+    "T1_1_3_5",
+    "T2_1_3_5",
+    "T1_1_3_6",
+    "T2_1_3_6",
+    "T1_1_3_7",
+    "T2_1_3_7",
+    "T1_1_4_5",
+    "T2_1_4_5",
+    "T1_1_4_6",
+    "T2_1_4_6",
+    "T1_1_4_7",
+    "T2_1_4_7",
+    "T1_1_5_6",
+    "T2_1_5_6",
+    "T1_1_5_7",
+    "T2_1_5_7",
+    "T1_1_6_7",
+    "T2_1_6_7",
+    "T1_2_3_4",
+    "T2_2_3_4",
+    "T1_2_3_5",
+    "T2_2_3_5",
+    "T1_2_3_6",
+    "T2_2_3_6",
+    "T1_2_3_7",
+    "T2_2_3_7",
+    "T1_2_4_5",
+    "T2_2_4_5",
+    "T1_2_4_6",
+    "T2_2_4_6",
+    "T1_2_4_7",
+    "T2_2_4_7",
+    "T1_2_5_6",
+    "T2_2_5_6",
+    "T1_2_5_7",
+    "T2_2_5_7",
+    "T1_2_6_7",
+    "T2_2_6_7",
+    "T1_3_4_5",
+    "T2_3_4_5",
+    "T1_3_4_6",
+    "T2_3_4_6",
+    "T1_3_4_7",
+    "T2_3_4_7",
+    "T1_3_5_6",
+    "T2_3_5_6",
+    "T1_3_5_7",
+    "T2_3_5_7",
+    "T1_3_6_7",
+    "T2_3_6_7",
+    "T1_4_5_6",
+    "T2_4_5_6",
+    "T1_4_5_7",
+    "T2_4_5_7",
+    "T1_4_6_7",
+    "T2_4_6_7",
+    "T1_5_6_7",
+    "T2_5_6_7"
+  ],
+  "rows": [
+    {
+      "candidate": "U1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "E1"
+      ]
+    },
+    {
+      "candidate": "U2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "E2"
+      ]
+    },
+    {
+      "candidate": "U3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "E3"
+      ]
+    },
+    {
+      "candidate": "U4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "E4"
+      ]
+    },
+    {
+      "candidate": "U5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "E5"
+      ]
+    },
+    {
+      "candidate": "U6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "E6"
+      ]
+    },
+    {
+      "candidate": "V1_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V1_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V1_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V1_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V1_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V1_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "W1_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B1"
+      ]
+    },
+    {
+      "candidate": "V2_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V2_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V2_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V2_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V2_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V2_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "W2_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "V3_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V3_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V3_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V3_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V3_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V3_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "W3_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "V4_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V4_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V4_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V4_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V4_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V4_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "W4_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "V5_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V5_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V5_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V5_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V5_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V5_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "W5_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "V6_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V6_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V6_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V6_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V6_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V6_7",
+      "coordinate": "F7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "W6_7",
+      "coordinate": "G7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "V7_1",
+      "coordinate": "F1",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_1",
+      "coordinate": "G1",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "V7_2",
+      "coordinate": "F2",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_2",
+      "coordinate": "G2",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "V7_3",
+      "coordinate": "F3",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_3",
+      "coordinate": "G3",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "V7_4",
+      "coordinate": "F4",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_4",
+      "coordinate": "G4",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "V7_5",
+      "coordinate": "F5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_5",
+      "coordinate": "G5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "V7_6",
+      "coordinate": "F6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "W7_6",
+      "coordinate": "G6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T1_1_2_3",
+      "coordinate": "H1_2",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T2_1_2_3",
+      "coordinate": "H1_3",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "T1_1_2_4",
+      "coordinate": "H1_2",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T2_1_2_4",
+      "coordinate": "H1_4",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "T1_1_2_5",
+      "coordinate": "H1_2",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_1_2_5",
+      "coordinate": "H1_5",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "T1_1_2_6",
+      "coordinate": "H1_2",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_1_2_6",
+      "coordinate": "H1_6",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "T1_1_2_7",
+      "coordinate": "H1_2",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_1_2_7",
+      "coordinate": "H1_7",
+      "coefficient_monomial": [
+        "B2"
+      ]
+    },
+    {
+      "candidate": "T1_1_3_4",
+      "coordinate": "H1_3",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T2_1_3_4",
+      "coordinate": "H1_4",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_1_3_5",
+      "coordinate": "H1_3",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_1_3_5",
+      "coordinate": "H1_5",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_1_3_6",
+      "coordinate": "H1_3",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_1_3_6",
+      "coordinate": "H1_6",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_1_3_7",
+      "coordinate": "H1_3",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_1_3_7",
+      "coordinate": "H1_7",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_1_4_5",
+      "coordinate": "H1_4",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_1_4_5",
+      "coordinate": "H1_5",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_1_4_6",
+      "coordinate": "H1_4",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_1_4_6",
+      "coordinate": "H1_6",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_1_4_7",
+      "coordinate": "H1_4",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_1_4_7",
+      "coordinate": "H1_7",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_1_5_6",
+      "coordinate": "H1_5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_1_5_6",
+      "coordinate": "H1_6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_1_5_7",
+      "coordinate": "H1_5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_1_5_7",
+      "coordinate": "H1_7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_1_6_7",
+      "coordinate": "H1_6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_1_6_7",
+      "coordinate": "H1_7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T1_2_3_4",
+      "coordinate": "H2_3",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T2_2_3_4",
+      "coordinate": "H2_4",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_2_3_5",
+      "coordinate": "H2_3",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_2_3_5",
+      "coordinate": "H2_5",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_2_3_6",
+      "coordinate": "H2_3",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_2_3_6",
+      "coordinate": "H2_6",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_2_3_7",
+      "coordinate": "H2_3",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_2_3_7",
+      "coordinate": "H2_7",
+      "coefficient_monomial": [
+        "B3"
+      ]
+    },
+    {
+      "candidate": "T1_2_4_5",
+      "coordinate": "H2_4",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_2_4_5",
+      "coordinate": "H2_5",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_2_4_6",
+      "coordinate": "H2_4",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_2_4_6",
+      "coordinate": "H2_6",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_2_4_7",
+      "coordinate": "H2_4",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_2_4_7",
+      "coordinate": "H2_7",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_2_5_6",
+      "coordinate": "H2_5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_2_5_6",
+      "coordinate": "H2_6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_2_5_7",
+      "coordinate": "H2_5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_2_5_7",
+      "coordinate": "H2_7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_2_6_7",
+      "coordinate": "H2_6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_2_6_7",
+      "coordinate": "H2_7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T1_3_4_5",
+      "coordinate": "H3_4",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T2_3_4_5",
+      "coordinate": "H3_5",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_3_4_6",
+      "coordinate": "H3_4",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_3_4_6",
+      "coordinate": "H3_6",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_3_4_7",
+      "coordinate": "H3_4",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_3_4_7",
+      "coordinate": "H3_7",
+      "coefficient_monomial": [
+        "B4"
+      ]
+    },
+    {
+      "candidate": "T1_3_5_6",
+      "coordinate": "H3_5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_3_5_6",
+      "coordinate": "H3_6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_3_5_7",
+      "coordinate": "H3_5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_3_5_7",
+      "coordinate": "H3_7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_3_6_7",
+      "coordinate": "H3_6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_3_6_7",
+      "coordinate": "H3_7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T1_4_5_6",
+      "coordinate": "H4_5",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T2_4_5_6",
+      "coordinate": "H4_6",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_4_5_7",
+      "coordinate": "H4_5",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_4_5_7",
+      "coordinate": "H4_7",
+      "coefficient_monomial": [
+        "B5"
+      ]
+    },
+    {
+      "candidate": "T1_4_6_7",
+      "coordinate": "H4_6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_4_6_7",
+      "coordinate": "H4_7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    },
+    {
+      "candidate": "T1_5_6_7",
+      "coordinate": "H5_6",
+      "coefficient_monomial": [
+        "B7"
+      ]
+    },
+    {
+      "candidate": "T2_5_6_7",
+      "coordinate": "H5_7",
+      "coefficient_monomial": [
+        "B6"
+      ]
+    }
+  ],
+  "matrix_format": "sparse [row,column,integer]",
+  "indices": "zero based",
+  "entries": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      1
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      5,
+      5,
+      1
+    ],
+    [
+      6,
+      6,
+      -1
+    ],
+    [
+      7,
+      7,
+      1
+    ],
+    [
+      8,
+      8,
+      -1
+    ],
+    [
+      9,
+      9,
+      1
+    ],
+    [
+      10,
+      10,
+      -1
+    ],
+    [
+      11,
+      11,
+      1
+    ],
+    [
+      12,
+      12,
+      -1
+    ],
+    [
+      13,
+      13,
+      1
+    ],
+    [
+      14,
+      14,
+      -1
+    ],
+    [
+      15,
+      15,
+      1
+    ],
+    [
+      16,
+      16,
+      -1
+    ],
+    [
+      17,
+      17,
+      1
+    ],
+    [
+      18,
+      18,
+      -1
+    ],
+    [
+      19,
+      19,
+      1
+    ],
+    [
+      20,
+      20,
+      -1
+    ],
+    [
+      21,
+      21,
+      1
+    ],
+    [
+      22,
+      22,
+      -1
+    ],
+    [
+      23,
+      23,
+      1
+    ],
+    [
+      24,
+      24,
+      -1
+    ],
+    [
+      25,
+      25,
+      1
+    ],
+    [
+      26,
+      26,
+      -1
+    ],
+    [
+      27,
+      27,
+      1
+    ],
+    [
+      28,
+      28,
+      -1
+    ],
+    [
+      29,
+      29,
+      1
+    ],
+    [
+      30,
+      30,
+      -1
+    ],
+    [
+      31,
+      31,
+      1
+    ],
+    [
+      32,
+      32,
+      -1
+    ],
+    [
+      33,
+      33,
+      1
+    ],
+    [
+      34,
+      34,
+      -1
+    ],
+    [
+      35,
+      35,
+      1
+    ],
+    [
+      36,
+      36,
+      -1
+    ],
+    [
+      37,
+      37,
+      1
+    ],
+    [
+      38,
+      38,
+      -1
+    ],
+    [
+      39,
+      39,
+      1
+    ],
+    [
+      40,
+      40,
+      -1
+    ],
+    [
+      41,
+      41,
+      1
+    ],
+    [
+      42,
+      42,
+      -1
+    ],
+    [
+      43,
+      43,
+      1
+    ],
+    [
+      44,
+      44,
+      -1
+    ],
+    [
+      45,
+      45,
+      1
+    ],
+    [
+      46,
+      46,
+      -1
+    ],
+    [
+      47,
+      47,
+      1
+    ],
+    [
+      48,
+      48,
+      -1
+    ],
+    [
+      49,
+      49,
+      1
+    ],
+    [
+      50,
+      50,
+      -1
+    ],
+    [
+      51,
+      51,
+      1
+    ],
+    [
+      52,
+      52,
+      -1
+    ],
+    [
+      53,
+      53,
+      1
+    ],
+    [
+      54,
+      54,
+      -1
+    ],
+    [
+      55,
+      55,
+      1
+    ],
+    [
+      56,
+      56,
+      -1
+    ],
+    [
+      57,
+      57,
+      1
+    ],
+    [
+      58,
+      58,
+      -1
+    ],
+    [
+      59,
+      59,
+      1
+    ],
+    [
+      60,
+      60,
+      -1
+    ],
+    [
+      61,
+      61,
+      1
+    ],
+    [
+      62,
+      62,
+      -1
+    ],
+    [
+      63,
+      63,
+      1
+    ],
+    [
+      64,
+      64,
+      -1
+    ],
+    [
+      65,
+      65,
+      1
+    ],
+    [
+      66,
+      66,
+      -1
+    ],
+    [
+      67,
+      67,
+      1
+    ],
+    [
+      68,
+      68,
+      -1
+    ],
+    [
+      69,
+      69,
+      1
+    ],
+    [
+      70,
+      70,
+      -1
+    ],
+    [
+      71,
+      71,
+      1
+    ],
+    [
+      72,
+      72,
+      -1
+    ],
+    [
+      73,
+      73,
+      1
+    ],
+    [
+      74,
+      74,
+      -1
+    ],
+    [
+      75,
+      75,
+      1
+    ],
+    [
+      76,
+      76,
+      -1
+    ],
+    [
+      77,
+      77,
+      1
+    ],
+    [
+      78,
+      78,
+      -1
+    ],
+    [
+      79,
+      79,
+      1
+    ],
+    [
+      80,
+      80,
+      -1
+    ],
+    [
+      81,
+      81,
+      1
+    ],
+    [
+      82,
+      82,
+      -1
+    ],
+    [
+      83,
+      83,
+      1
+    ],
+    [
+      84,
+      84,
+      -1
+    ],
+    [
+      85,
+      85,
+      1
+    ],
+    [
+      86,
+      86,
+      -1
+    ],
+    [
+      87,
+      87,
+      1
+    ],
+    [
+      88,
+      88,
+      -1
+    ],
+    [
+      89,
+      89,
+      1
+    ],
+    [
+      90,
+      90,
+      1
+    ],
+    [
+      91,
+      91,
+      1
+    ],
+    [
+      92,
+      92,
+      1
+    ],
+    [
+      93,
+      93,
+      1
+    ],
+    [
+      94,
+      94,
+      1
+    ],
+    [
+      95,
+      95,
+      1
+    ],
+    [
+      96,
+      96,
+      1
+    ],
+    [
+      97,
+      97,
+      1
+    ],
+    [
+      98,
+      98,
+      1
+    ],
+    [
+      99,
+      99,
+      1
+    ],
+    [
+      100,
+      100,
+      1
+    ],
+    [
+      101,
+      101,
+      1
+    ],
+    [
+      102,
+      102,
+      1
+    ],
+    [
+      103,
+      103,
+      1
+    ],
+    [
+      104,
+      104,
+      1
+    ],
+    [
+      105,
+      105,
+      1
+    ],
+    [
+      106,
+      106,
+      1
+    ],
+    [
+      107,
+      107,
+      1
+    ],
+    [
+      108,
+      108,
+      1
+    ],
+    [
+      109,
+      109,
+      1
+    ],
+    [
+      110,
+      110,
+      1
+    ],
+    [
+      111,
+      111,
+      1
+    ],
+    [
+      112,
+      112,
+      1
+    ],
+    [
+      113,
+      113,
+      1
+    ],
+    [
+      114,
+      114,
+      1
+    ],
+    [
+      115,
+      115,
+      1
+    ],
+    [
+      116,
+      116,
+      1
+    ],
+    [
+      117,
+      117,
+      1
+    ],
+    [
+      118,
+      118,
+      1
+    ],
+    [
+      119,
+      119,
+      1
+    ],
+    [
+      120,
+      120,
+      1
+    ],
+    [
+      121,
+      121,
+      1
+    ],
+    [
+      122,
+      122,
+      1
+    ],
+    [
+      123,
+      123,
+      1
+    ],
+    [
+      124,
+      124,
+      1
+    ],
+    [
+      125,
+      125,
+      1
+    ],
+    [
+      126,
+      126,
+      1
+    ],
+    [
+      127,
+      127,
+      1
+    ],
+    [
+      128,
+      128,
+      1
+    ],
+    [
+      129,
+      129,
+      1
+    ],
+    [
+      130,
+      130,
+      1
+    ],
+    [
+      131,
+      131,
+      1
+    ],
+    [
+      132,
+      132,
+      1
+    ],
+    [
+      133,
+      133,
+      1
+    ],
+    [
+      134,
+      134,
+      1
+    ],
+    [
+      135,
+      135,
+      1
+    ],
+    [
+      136,
+      136,
+      1
+    ],
+    [
+      137,
+      137,
+      1
+    ],
+    [
+      138,
+      138,
+      1
+    ],
+    [
+      139,
+      139,
+      1
+    ],
+    [
+      140,
+      140,
+      1
+    ],
+    [
+      141,
+      141,
+      1
+    ],
+    [
+      142,
+      142,
+      1
+    ],
+    [
+      143,
+      143,
+      1
+    ],
+    [
+      144,
+      144,
+      1
+    ],
+    [
+      145,
+      145,
+      1
+    ],
+    [
+      146,
+      146,
+      1
+    ],
+    [
+      147,
+      147,
+      1
+    ],
+    [
+      148,
+      148,
+      1
+    ],
+    [
+      149,
+      149,
+      1
+    ],
+    [
+      150,
+      150,
+      1
+    ],
+    [
+      151,
+      151,
+      1
+    ],
+    [
+      152,
+      152,
+      1
+    ],
+    [
+      153,
+      153,
+      1
+    ],
+    [
+      154,
+      154,
+      1
+    ],
+    [
+      155,
+      155,
+      1
+    ],
+    [
+      156,
+      156,
+      1
+    ],
+    [
+      157,
+      157,
+      1
+    ],
+    [
+      158,
+      158,
+      1
+    ],
+    [
+      159,
+      159,
+      1
+    ]
+  ],
+  "triangularity": "LOWER",
+  "diagonal": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "determinant": 1,
+  "all_overlaps": [],
+  "status": "PASS"
+}

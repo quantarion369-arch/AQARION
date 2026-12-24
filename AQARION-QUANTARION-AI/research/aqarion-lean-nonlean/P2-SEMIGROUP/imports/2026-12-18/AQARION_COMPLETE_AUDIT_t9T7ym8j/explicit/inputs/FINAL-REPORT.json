@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "n": 6,
+      "field": "QQ",
+      "candidate_stage_completed": true,
+      "next_syzygy_stage_completed": true,
+      "clean_exit": true,
+      "status": "PASS"
+    },
+    {
+      "n": 6,
+      "field": "F2",
+      "candidate_stage_completed": true,
+      "next_syzygy_stage_completed": true,
+      "clean_exit": true,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Finite n=6 candidate completeness/minimality and one further exact syzygy stage over QQ and F2.",
+  "full_resolution": "NOT COMPUTED",
+  "uniform_completeness": "NOT PROVED",
+  "uniform_minimality": "NOT PROVED",
+  "Lean": "OPEN",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

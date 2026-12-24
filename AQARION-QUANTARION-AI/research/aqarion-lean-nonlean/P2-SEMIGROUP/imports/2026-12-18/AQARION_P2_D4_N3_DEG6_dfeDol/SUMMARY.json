@@ -1,0 +1,18 @@
+{
+  "status": "EXPECTED_PATTERN_PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "source_sha256": "2a6330cea9240bcb41ebb91ed151a4db3583a537ff6d26a4cfa2afa484619cfd",
+  "input_d3_source_sha256": "401dc37c8738ada493b481aeb6f0c0f2d84c2957441280c1c5ab547d5be17d3e",
+  "input_d3_matrix_sha256": "3400affee172d192a7b854087a672778bf77155ee5be56e4e9f6d60b479d0e31",
+  "input_d3_manifest_sha256": "2d72a1bf4bb37109021ff643c19f17c0e00fe14b7879552cadd1b61fb4546809",
+  "quadratic_multiple_count": 324,
+  "rank_over_QQ": 323,
+  "kernel_dimension_over_QQ": 1,
+  "integer_relations_verified": 1,
+  "single_primitive_relation_spans_integral_degree6_kernel": true,
+  "degree6_exactness_at_F2": "NOT CHECKED",
+  "global_kernel_generation": "NOT CHECKED",
+  "complete_resolution": "NOT ESTABLISHED",
+  "python": "3.13.13",
+  "elapsed_seconds": 0.091
+}

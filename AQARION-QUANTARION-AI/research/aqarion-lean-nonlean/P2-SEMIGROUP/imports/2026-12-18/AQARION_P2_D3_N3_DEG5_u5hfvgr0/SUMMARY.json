@@ -1,0 +1,19 @@
+{
+  "status": "INTEGRAL_DEGREE5_PASS",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "d2_source_sha256": "8aa1b78569bb061b9d06c911a80c349835537e74cb731f75f485f923cfc18bee",
+  "d2_matrix_sha256": "dc23796f7b424c9ed17158457945d4a5d960ad50e798a75685aa5bb8d67d6130",
+  "d3_source_sha256": "401dc37c8738ada493b481aeb6f0c0f2d84c2957441280c1c5ab547d5be17d3e",
+  "d3_matrix_sha256": "3400affee172d192a7b854087a672778bf77155ee5be56e4e9f6d60b479d0e31",
+  "degree5_d2_rank_QQ": 504,
+  "degree5_kernel_dimension_QQ": 72,
+  "degree5_d3_image_rank_QQ": 72,
+  "degree5_QQ_equality": true,
+  "unit_minor_determinant": "-1",
+  "unit_minor_pass": true,
+  "all_72_compositions_zero_over_Z": true,
+  "higher_degree_generation": "NOT CHECKED",
+  "complete_resolution": "NOT ESTABLISHED",
+  "python": "3.13.13",
+  "elapsed_seconds": 0.142
+}

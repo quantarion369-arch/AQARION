@@ -1,0 +1,3 @@
+field,generators,pairs,zero_remainders,nonzero_remainders,division_steps,leading_terms_match
+QQ,15,105,105,0,214,True
+F2,15,105,105,0,214,True

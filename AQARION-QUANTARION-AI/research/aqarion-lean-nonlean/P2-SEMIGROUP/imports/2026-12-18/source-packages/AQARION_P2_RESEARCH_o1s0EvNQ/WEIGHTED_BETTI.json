@@ -1,0 +1,189 @@
+[
+  {
+    "fields_checked": [
+      2,
+      32003
+    ],
+    "n": 3,
+    "weighted_betti": [
+      {
+        "degree": 0,
+        "rank": 1,
+        "stage": 0
+      },
+      {
+        "degree": 2,
+        "rank": 9,
+        "stage": 1
+      },
+      {
+        "degree": 3,
+        "rank": 16,
+        "stage": 2
+      },
+      {
+        "degree": 4,
+        "rank": 9,
+        "stage": 3
+      },
+      {
+        "degree": 6,
+        "rank": 1,
+        "stage": 4
+      }
+    ]
+  },
+  {
+    "fields_checked": [
+      2,
+      32003
+    ],
+    "n": 4,
+    "weighted_betti": [
+      {
+        "degree": 0,
+        "rank": 1,
+        "stage": 0
+      },
+      {
+        "degree": 3,
+        "rank": 8,
+        "stage": 1
+      },
+      {
+        "degree": 4,
+        "rank": 6,
+        "stage": 1
+      },
+      {
+        "degree": 4,
+        "rank": 3,
+        "stage": 2
+      },
+      {
+        "degree": 5,
+        "rank": 24,
+        "stage": 2
+      },
+      {
+        "degree": 6,
+        "rank": 8,
+        "stage": 2
+      },
+      {
+        "degree": 6,
+        "rank": 8,
+        "stage": 3
+      },
+      {
+        "degree": 7,
+        "rank": 24,
+        "stage": 3
+      },
+      {
+        "degree": 8,
+        "rank": 3,
+        "stage": 3
+      },
+      {
+        "degree": 8,
+        "rank": 6,
+        "stage": 4
+      },
+      {
+        "degree": 9,
+        "rank": 8,
+        "stage": 4
+      },
+      {
+        "degree": 12,
+        "rank": 1,
+        "stage": 5
+      }
+    ]
+  },
+  {
+    "fields_checked": [
+      2,
+      32003
+    ],
+    "n": 5,
+    "weighted_betti": [
+      {
+        "degree": 0,
+        "rank": 1,
+        "stage": 0
+      },
+      {
+        "degree": 4,
+        "rank": 10,
+        "stage": 1
+      },
+      {
+        "degree": 6,
+        "rank": 10,
+        "stage": 1
+      },
+      {
+        "degree": 5,
+        "rank": 4,
+        "stage": 2
+      },
+      {
+        "degree": 7,
+        "rank": 40,
+        "stage": 2
+      },
+      {
+        "degree": 9,
+        "rank": 20,
+        "stage": 2
+      },
+      {
+        "degree": 8,
+        "rank": 15,
+        "stage": 3
+      },
+      {
+        "degree": 10,
+        "rank": 60,
+        "stage": 3
+      },
+      {
+        "degree": 12,
+        "rank": 15,
+        "stage": 3
+      },
+      {
+        "degree": 11,
+        "rank": 20,
+        "stage": 4
+      },
+      {
+        "degree": 13,
+        "rank": 40,
+        "stage": 4
+      },
+      {
+        "degree": 15,
+        "rank": 4,
+        "stage": 4
+      },
+      {
+        "degree": 14,
+        "rank": 10,
+        "stage": 5
+      },
+      {
+        "degree": 16,
+        "rank": 10,
+        "stage": 5
+      },
+      {
+        "degree": 20,
+        "rank": 1,
+        "stage": 6
+      }
+    ]
+  }
+]

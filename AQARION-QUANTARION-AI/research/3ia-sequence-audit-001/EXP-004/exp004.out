@@ -1,0 +1,14 @@
+AQARION_EXP004
+python: 3.13.13
+platform: Android-14-aarch64-64bit-ELF
+observed: (8, 13, 8, 5, 13, 8)
+observed_mask: CPCPPC
+all_sequences: 729
+exact_mask_all: 8 / 729
+exactly_three_prime_positions: 160
+exact_mask_given_three_primes: 8 / 160
+fixed_multiset: 60
+exact_mask_fixed_multiset: 3 / 60
+fixed_multiset_index_sum_distribution: [(37, 60)]
+RESULT: ALL ASSERTIONS PASSED
+script_sha256: 76299829859877cf72c202a6ba5570c1b9eae3ee9a500082f3577157b662e3d7

@@ -1,0 +1,308 @@
+{
+  "status": "PASS",
+  "topology": [
+    {
+      "n": 3,
+      "field": "QQ",
+      "induced_supports_checked": 64,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        9,
+        16,
+        9,
+        1
+      ],
+      "seconds": 0.033
+    },
+    {
+      "n": 3,
+      "field": "F2",
+      "induced_supports_checked": 64,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        9,
+        16,
+        9,
+        1
+      ],
+      "seconds": 0.02
+    },
+    {
+      "n": 3,
+      "field": "F3",
+      "induced_supports_checked": 64,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        9,
+        16,
+        9,
+        1
+      ],
+      "seconds": 0.019
+    },
+    {
+      "n": 3,
+      "field": "F32003",
+      "induced_supports_checked": 64,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        9,
+        16,
+        9,
+        1
+      ],
+      "seconds": 0.02
+    },
+    {
+      "n": 4,
+      "field": "QQ",
+      "induced_supports_checked": 256,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        14,
+        35,
+        35,
+        14,
+        1
+      ],
+      "seconds": 0.525
+    },
+    {
+      "n": 4,
+      "field": "F2",
+      "induced_supports_checked": 256,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        14,
+        35,
+        35,
+        14,
+        1
+      ],
+      "seconds": 0.192
+    },
+    {
+      "n": 4,
+      "field": "F3",
+      "induced_supports_checked": 256,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        14,
+        35,
+        35,
+        14,
+        1
+      ],
+      "seconds": 0.192
+    },
+    {
+      "n": 4,
+      "field": "F32003",
+      "induced_supports_checked": 256,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        14,
+        35,
+        35,
+        14,
+        1
+      ],
+      "seconds": 0.201
+    },
+    {
+      "n": 5,
+      "field": "QQ",
+      "induced_supports_checked": 1024,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        20,
+        64,
+        90,
+        64,
+        20,
+        1
+      ],
+      "seconds": 10.478
+    },
+    {
+      "n": 5,
+      "field": "F2",
+      "induced_supports_checked": 1024,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        20,
+        64,
+        90,
+        64,
+        20,
+        1
+      ],
+      "seconds": 2.329
+    },
+    {
+      "n": 5,
+      "field": "F3",
+      "induced_supports_checked": 1024,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        20,
+        64,
+        90,
+        64,
+        20,
+        1
+      ],
+      "seconds": 2.319
+    },
+    {
+      "n": 5,
+      "field": "F32003",
+      "induced_supports_checked": 1024,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "PASS",
+      "actual_totals": [
+        1,
+        20,
+        64,
+        90,
+        64,
+        20,
+        1
+      ],
+      "seconds": 2.474
+    },
+    {
+      "n": 6,
+      "field": "QQ",
+      "induced_supports_checked": 4096,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "NOT_REQUESTED",
+      "actual_totals": [
+        1,
+        27,
+        105,
+        189,
+        189,
+        105,
+        27,
+        1
+      ],
+      "seconds": 19.302
+    },
+    {
+      "n": 6,
+      "field": "F2",
+      "induced_supports_checked": 4096,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "NOT_REQUESTED",
+      "actual_totals": [
+        1,
+        27,
+        105,
+        189,
+        189,
+        105,
+        27,
+        1
+      ],
+      "seconds": 4.738
+    },
+    {
+      "n": 6,
+      "field": "F3",
+      "induced_supports_checked": 4096,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "NOT_REQUESTED",
+      "actual_totals": [
+        1,
+        27,
+        105,
+        189,
+        189,
+        105,
+        27,
+        1
+      ],
+      "seconds": 4.743
+    },
+    {
+      "n": 6,
+      "field": "F32003",
+      "induced_supports_checked": 4096,
+      "literal_homology": "PASS",
+      "support_classification": "PASS",
+      "all_betti_stages": "PASS",
+      "dual_links": "NOT_REQUESTED",
+      "actual_totals": [
+        1,
+        27,
+        105,
+        189,
+        189,
+        105,
+        27,
+        1
+      ],
+      "seconds": 5.118
+    }
+  ],
+  "formula_identities": {
+    "range": "n=3..30",
+    "self_duality": "PASS",
+    "face_derived_vs_betti_numerator": "PASS",
+    "scope": "Finite exact identity checks, not an all-n proof"
+  },
+  "scope": "Finite computations only"
+}

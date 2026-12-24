@@ -1,0 +1,17 @@
+AQARION_EXP003
+python: 3.13.13
+platform: Android-14-aarch64-64bit-ELF
+sequence: (8, 13, 8, 5, 13, 8)
+fibonacci_indices: (6, 7, 6, 5, 7, 6)
+fibonacci_values: [8, 13, 8, 5, 13, 8]
+prime_mask: (False, True, False, True, True, False)
+prime_values: [13, 5, 13]
+prime_count: 3
+prime_sum: 31
+sequence_sum: 55
+index_sum: 37
+index_sum_is_prime: True
+prime_mask_permutations: 3 / 60
+index_sum_distribution: [(37, 60)]
+RESULT: ALL ASSERTIONS PASSED
+script_sha256: 3adeeebc7ab6e21d157c82a9b6e0ce8a024e721c929dd90ecf1f46305ee280d6

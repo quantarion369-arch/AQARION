@@ -1,0 +1,12 @@
+AQARION_AQ_FDDS_006
+python: 3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0
+platform: Android-14-aarch64-64bit-ELF
+max_n: 5
+arithmetic: exact integer and rational
+N_SUMMARY: {"cycle_type_count": 1, "maps": 1, "max_transient_states": 0, "n": 1}
+N_SUMMARY: {"cycle_type_count": 3, "maps": 4, "max_transient_states": 1, "n": 2}
+N_SUMMARY: {"cycle_type_count": 6, "maps": 27, "max_transient_states": 2, "n": 3}
+N_SUMMARY: {"cycle_type_count": 11, "maps": 256, "max_transient_states": 3, "n": 4}
+N_SUMMARY: {"cycle_type_count": 18, "maps": 3125, "max_transient_states": 4, "n": 5}
+REPORT: results/aq_fdds006_report.json
+STATUS: PASS

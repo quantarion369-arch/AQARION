@@ -1,0 +1,47 @@
+{
+  "elapsed_seconds": 7.733,
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "homology_field_tests": 2688,
+  "homology_fields": [
+    2,
+    32003
+  ],
+  "induced_support_pairs": 1344,
+  "integral_connecting_unit_minors": 8184,
+  "integral_sphere_cycles": 75,
+  "matrix_field_rank_tests": 40920,
+  "matrix_fields": [
+    2,
+    3,
+    5,
+    101,
+    32003
+  ],
+  "matrix_n_range": [
+    3,
+    12
+  ],
+  "matrix_subsets": 8184,
+  "platform": "Android-14-aarch64-64bit-ELF",
+  "python": "3.13.13",
+  "scope": [
+    "Finite verification, not a uniform proof.",
+    "Chain identities and selected determinants are exact integers.",
+    "Direct homology is computed over two finite fields.",
+    "Every independent E-support/B-support pair is enumerated in range.",
+    "Matrix entries are constructed from the proved connecting formula.",
+    "Matrix and homology checks share one modular rank routine.",
+    "Integral target generation uses the written simplex-exactness proof.",
+    "Original-ring regularity and syzygy generation are not checked.",
+    "Integral exactness of a full resolution and Lean are not checked.",
+    "No archived project receipts are read or modified."
+  ],
+  "source_sha256": "241a3390cdd89a75908746270ceedf1980bc5b9f530bb1e795ec270199acf971",
+  "status": "PASS",
+  "support_n_range": [
+    3,
+    5
+  ],
+  "target_independence_unit_minors": 10,
+  "weighted_Hochster_aggregation": "PASS"
+}

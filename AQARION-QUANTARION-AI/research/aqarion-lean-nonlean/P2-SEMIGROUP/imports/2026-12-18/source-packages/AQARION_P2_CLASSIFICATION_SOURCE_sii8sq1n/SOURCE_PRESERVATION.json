@@ -1,0 +1,13 @@
+{
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "record_type": "SOURCE_PRESERVATION_ONLY",
+  "source_file": "aq_p2_classification_audit.py",
+  "source_sha256": "c5092e150fcc01d941efcf03c5c5469caf0ed93404f163af589a5f25f9f33225",
+  "matches_user_reported_n7_hash": true,
+  "execution_performed_by_this_command": false,
+  "scope": [
+    "Preserves the current source bytes.",
+    "Does not recreate or authenticate the earlier execution.",
+    "Does not certify the uniform theorem."
+  ]
+}

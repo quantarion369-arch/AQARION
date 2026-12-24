@@ -1,0 +1,1311 @@
+{
+  "n": 8,
+  "coefficient_ring": "ZZ",
+  "monomial_format": "sorted list of variable names",
+  "variable_weights": {
+    "A": 1,
+    "C": 6,
+    "E1": 1,
+    "E2": 1,
+    "E3": 1,
+    "E4": 1,
+    "E5": 1,
+    "E6": 1,
+    "E7": 1,
+    "E8": 1,
+    "B1": 6,
+    "B2": 6,
+    "B3": 6,
+    "B4": 6,
+    "B5": 6,
+    "B6": 6,
+    "B7": 6,
+    "B8": 6
+  },
+  "target_basis": [
+    "1"
+  ],
+  "anchor": "U8=0; not a free-module basis element",
+  "columns": [
+    {
+      "label": "F1",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B1"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G1",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B1",
+                "E1"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F2",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B2"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G2",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B2",
+                "E2"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F3",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B3"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G3",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B3",
+                "E3"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F4",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B4"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E3",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G4",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B4",
+                "E4"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F5",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B5"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G5",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B5",
+                "E5"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F6",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G6",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B6",
+                "E6"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F7",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G7",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B7",
+                "E7"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "F8",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "G8",
+      "weighted_degree": 7,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "A",
+                "C"
+              ],
+              "coefficient": -1
+            },
+            {
+              "monomial": [
+                "B8",
+                "E8"
+              ],
+              "coefficient": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_2",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B2"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_3",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B3"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_4",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B4"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E3",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_5",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B5"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E3",
+                "E4",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_6",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H1_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B1",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_3",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B3"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E4",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_4",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B4"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E3",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_5",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B5"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E3",
+                "E4",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_6",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E3",
+                "E4",
+                "E5",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B2",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E3",
+                "E4",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H3_4",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B3",
+                "B4"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E5",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H3_5",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B3",
+                "B5"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E4",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H3_6",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B3",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E4",
+                "E5",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H3_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B3",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E4",
+                "E5",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H3_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B3",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E4",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H4_5",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B4",
+                "B5"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E6",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H4_6",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B4",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E5",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H4_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B4",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E5",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H4_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B4",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H5_6",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B5",
+                "B6"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E7",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H5_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B5",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E6",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H5_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B5",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E6",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H6_7",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B6",
+                "B7"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E8"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H6_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B6",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E7"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H7_8",
+      "weighted_degree": 12,
+      "coordinates": [
+        {
+          "coordinate": "1",
+          "terms": [
+            {
+              "monomial": [
+                "B7",
+                "B8"
+              ],
+              "coefficient": 1
+            },
+            {
+              "monomial": [
+                "C",
+                "E1",
+                "E2",
+                "E3",
+                "E4",
+                "E5",
+                "E6"
+              ],
+              "coefficient": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

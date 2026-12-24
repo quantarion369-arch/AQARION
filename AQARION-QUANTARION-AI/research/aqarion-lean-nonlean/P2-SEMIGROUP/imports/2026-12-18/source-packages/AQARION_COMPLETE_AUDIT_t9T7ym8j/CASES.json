@@ -1,0 +1,102 @@
+[
+  {
+    "name": "explicit_n6_QQ",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS explicit_n6_QQ"
+  },
+  {
+    "name": "explicit_n6_F2",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS explicit_n6_F2"
+  },
+  {
+    "name": "tables_n3_QQ_L4",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n3_QQ_L4"
+  },
+  {
+    "name": "tables_n3_F2_L4",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n3_F2_L4"
+  },
+  {
+    "name": "tables_n3_F3_L4",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n3_F3_L4"
+  },
+  {
+    "name": "tables_n3_F32003_L4",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n3_F32003_L4"
+  },
+  {
+    "name": "tables_n4_QQ_L5",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n4_QQ_L5"
+  },
+  {
+    "name": "tables_n4_F2_L5",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n4_F2_L5"
+  },
+  {
+    "name": "tables_n4_F3_L5",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n4_F3_L5"
+  },
+  {
+    "name": "tables_n4_F32003_L5",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n4_F32003_L5"
+  },
+  {
+    "name": "tables_n5_QQ_L6",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n5_QQ_L6"
+  },
+  {
+    "name": "tables_n5_F2_L6",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n5_F2_L6"
+  },
+  {
+    "name": "tables_n5_F3_L6",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n5_F3_L6"
+  },
+  {
+    "name": "tables_n5_F32003_L6",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n5_F32003_L6"
+  },
+  {
+    "name": "tables_n6_QQ_L7",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n6_QQ_L7"
+  },
+  {
+    "name": "tables_n6_F2_L7",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n6_F2_L7"
+  },
+  {
+    "name": "tables_n6_F3_L7",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n6_F3_L7"
+  },
+  {
+    "name": "tables_n6_F32003_L7",
+    "timeout_seconds": 1800,
+    "success_marker": "AUDIT_CASE_PASS tables_n6_F32003_L7"
+  },
+  {
+    "name": "tables_n7_F32003_L4",
+    "timeout_seconds": 3500,
+    "success_marker": "AUDIT_CASE_PASS tables_n7_F32003_L4"
+  },
+  {
+    "name": "tables_n8_F32003_L4",
+    "timeout_seconds": 3500,
+    "success_marker": "AUDIT_CASE_PASS tables_n8_F32003_L4"
+  }
+]

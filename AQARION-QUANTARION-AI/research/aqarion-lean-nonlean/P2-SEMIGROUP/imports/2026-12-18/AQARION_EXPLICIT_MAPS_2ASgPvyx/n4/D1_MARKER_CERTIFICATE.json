@@ -1,0 +1,230 @@
+{
+  "n": 4,
+  "stage": "D1",
+  "ring": "ZZ",
+  "dimension": 14,
+  "column_order": [
+    "F1",
+    "G1",
+    "F2",
+    "G2",
+    "F3",
+    "G3",
+    "F4",
+    "G4",
+    "H1_2",
+    "H1_3",
+    "H1_4",
+    "H2_3",
+    "H2_4",
+    "H3_4"
+  ],
+  "rows": [
+    {
+      "candidate": "F1",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "A",
+        "B1"
+      ]
+    },
+    {
+      "candidate": "G1",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B1",
+        "E1"
+      ]
+    },
+    {
+      "candidate": "F2",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "A",
+        "B2"
+      ]
+    },
+    {
+      "candidate": "G2",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B2",
+        "E2"
+      ]
+    },
+    {
+      "candidate": "F3",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "A",
+        "B3"
+      ]
+    },
+    {
+      "candidate": "G3",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B3",
+        "E3"
+      ]
+    },
+    {
+      "candidate": "F4",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "A",
+        "B4"
+      ]
+    },
+    {
+      "candidate": "G4",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B4",
+        "E4"
+      ]
+    },
+    {
+      "candidate": "H1_2",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "candidate": "H1_3",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B1",
+        "B3"
+      ]
+    },
+    {
+      "candidate": "H1_4",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B1",
+        "B4"
+      ]
+    },
+    {
+      "candidate": "H2_3",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B2",
+        "B3"
+      ]
+    },
+    {
+      "candidate": "H2_4",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B2",
+        "B4"
+      ]
+    },
+    {
+      "candidate": "H3_4",
+      "coordinate": "1",
+      "coefficient_monomial": [
+        "B3",
+        "B4"
+      ]
+    }
+  ],
+  "matrix_format": "sparse [row,column,integer]",
+  "indices": "zero based",
+  "entries": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      1
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      5,
+      5,
+      1
+    ],
+    [
+      6,
+      6,
+      1
+    ],
+    [
+      7,
+      7,
+      1
+    ],
+    [
+      8,
+      8,
+      1
+    ],
+    [
+      9,
+      9,
+      1
+    ],
+    [
+      10,
+      10,
+      1
+    ],
+    [
+      11,
+      11,
+      1
+    ],
+    [
+      12,
+      12,
+      1
+    ],
+    [
+      13,
+      13,
+      1
+    ]
+  ],
+  "triangularity": "LOWER",
+  "diagonal": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "determinant": 1,
+  "all_overlaps": [],
+  "status": "PASS"
+}

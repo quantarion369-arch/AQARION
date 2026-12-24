@@ -1,0 +1,11 @@
+AQARION_AQ_FDDS_007
+python: 3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0
+platform: Android-14-aarch64-64bit-ELF
+max_n: 4
+arithmetic: exact rational
+N_SUMMARY: {"n": 1, "systems": 1, "forward_invariant": 1, "non_forward_invariant": 0, "divisible": 1, "nondivisible": 0, "invariant_divisible": 1, "invariant_nondivisible": 0, "noninvariant_divisible": 0, "noninvariant_nondivisible": 0}
+N_SUMMARY: {"n": 2, "systems": 8, "forward_invariant": 8, "non_forward_invariant": 0, "divisible": 8, "nondivisible": 0, "invariant_divisible": 8, "invariant_nondivisible": 0, "noninvariant_divisible": 0, "noninvariant_nondivisible": 0}
+N_SUMMARY: {"n": 3, "systems": 135, "forward_invariant": 99, "non_forward_invariant": 36, "divisible": 99, "nondivisible": 36, "invariant_divisible": 99, "invariant_nondivisible": 0, "noninvariant_divisible": 0, "noninvariant_nondivisible": 36}
+N_SUMMARY: {"n": 4, "systems": 3840, "forward_invariant": 1728, "non_forward_invariant": 2112, "divisible": 1944, "nondivisible": 1896, "invariant_divisible": 1728, "invariant_nondivisible": 0, "noninvariant_divisible": 216, "noninvariant_nondivisible": 1896}
+REPORT: results/aq_fdds007_report.json
+STATUS: PASS

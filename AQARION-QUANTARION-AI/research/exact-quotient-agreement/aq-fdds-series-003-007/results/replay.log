@@ -1,0 +1,15 @@
+AQARION_AQ_FDDS_003
+python: 3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0
+platform: Android-14-aarch64-64bit-ELF
+max_n: 4
+REGRESSION_TESTS: PASS
+N_SUMMARY: {"defect_checks": 2, "maps": 1, "max_gap": 0, "max_interaction_order": 1, "max_refinement_depth": 0, "n": 1, "partitions": 1, "positive_gap_systems": 0, "systems": 1}
+N_SUMMARY: {"defect_checks": 24, "maps": 4, "max_gap": 0, "max_interaction_order": 1, "max_refinement_depth": 0, "n": 2, "partitions": 2, "positive_gap_systems": 0, "systems": 8}
+N_SUMMARY: {"defect_checks": 540, "maps": 27, "max_gap": 0, "max_interaction_order": 1, "max_refinement_depth": 1, "n": 3, "partitions": 5, "positive_gap_systems": 0, "systems": 135}
+N_SUMMARY: {"defect_checks": 19200, "maps": 256, "max_gap": 1, "max_interaction_order": 2, "max_refinement_depth": 2, "n": 4, "partitions": 15, "positive_gap_systems": 72, "systems": 3840}
+TOTAL_SYSTEMS: 3984
+TOTAL_DEFECT_CHECKS: 19766
+STATUS: PASS
+CSV: results/aq_fdds003_results.csv
+REPORT: results/aq_fdds003_report.json
+SHA256: results/SHA256SUMS.txt

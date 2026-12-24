@@ -1,0 +1,12 @@
+AQARION_EXP005
+python: 3.13.13
+platform: Android-14-aarch64-64bit-ELF
+modulus=5 pisano_period=20 rank_of_apparition=5
+modulus=8 pisano_period=12 rank_of_apparition=6
+modulus=13 pisano_period=28 rank_of_apparition=7
+modulus=31 pisano_period=30 rank_of_apparition=30
+modulus=37 pisano_period=76 rank_of_apparition=19
+modulus=55 pisano_period=20 rank_of_apparition=10
+expected: {5: (20, 5), 8: (12, 6), 13: (28, 7), 31: (30, 30), 37: (76, 19), 55: (20, 10)}
+RESULT: ALL ASSERTIONS PASSED
+script_sha256: 9c143ce24b814559270a9ad01e12533419871aca9bec6f1b184375dfd722d0ca

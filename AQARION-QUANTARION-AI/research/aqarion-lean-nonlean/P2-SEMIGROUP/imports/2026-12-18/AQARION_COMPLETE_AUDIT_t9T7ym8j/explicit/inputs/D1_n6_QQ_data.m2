@@ -1,0 +1,3 @@
+matrixEntries = {{-e2*e3*e4*e5*e6+a*b1,-e1*e3*e4*e5*e6+a*b2,-e1*e2*e4*e5*e6+a*b3,-e1*e2*e3*e5*e6+a*b4,-e1*e2*e3*e4*e6+a*b5,-e1*e2*e3*e4*e5+a*b6,e1*b1-a*c,e2*b2-a*c,e3*b3-a*c,e4*b4-a*c,e5*b5-a*c,e6*b6-a*c,b1*b2-e3*e4*e5*e6*c,b1*b3-e2*e4*e5*e6*c,b1*b4-e2*e3*e5*e6*c,b1*b5-e2*e3*e4*e6*c,b1*b6-e2*e3*e4*e5*c,b2*b3-e1*e4*e5*e6*c,b2*b4-e1*e3*e5*e6*c,b2*b5-e1*e3*e4*e6*c,b2*b6-e1*e3*e4*e5*c,b3*b4-e1*e2*e5*e6*c,b3*b5-e1*e2*e4*e6*c,b3*b6-e1*e2*e4*e5*c,b4*b5-e1*e2*e3*e6*c,b4*b6-e1*e2*e3*e5*c,b5*b6-e1*e2*e3*e4*c}};
+targetDegrees = {{0}};
+sourceDegrees = {{5},{5},{5},{5},{5},{5},{5},{5},{5},{5},{5},{5},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8},{8}};

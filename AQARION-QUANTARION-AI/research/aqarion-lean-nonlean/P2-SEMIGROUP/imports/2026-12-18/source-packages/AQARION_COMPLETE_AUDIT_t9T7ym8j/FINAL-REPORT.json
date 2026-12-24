@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "python_topology": "PASS",
+  "literal_homology_range": "n=3..6",
+  "dual_link_range": "n=3..5",
+  "python_fields": [
+    "QQ",
+    "F2",
+    "F3",
+    "F32003"
+  ],
+  "formula_identity_range": "n=3..30",
+  "source_receipts_unchanged": {
+    "original": true,
+    "explicit": true
+  },
+  "m2_expected_cases": 20,
+  "m2_completed_cases": 20,
+  "m2_cases": [
+    {
+      "name": "explicit_n6_QQ",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "explicit_n6_F2",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n3_QQ_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n3_F2_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n3_F3_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n3_F32003_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n4_QQ_L5",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n4_F2_L5",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n4_F3_L5",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n4_F32003_L5",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n5_QQ_L6",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n5_F2_L6",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n5_F3_L6",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n5_F32003_L6",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n6_QQ_L7",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n6_F2_L7",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n6_F3_L7",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n6_F32003_L7",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 1800
+    },
+    {
+      "name": "tables_n7_F32003_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 3500
+    },
+    {
+      "name": "tables_n8_F32003_L4",
+      "status": "PASS",
+      "returncode": 0,
+      "timeout_seconds": 3500
+    }
+  ],
+  "scope": [
+    "Literal monomial induced homology and support classification",
+    "Directly enumerated Alexander-dual links",
+    "All Betti stages, including beta_0 and the final stage",
+    "Face-derived Hilbert numerator versus alternating Betti numerator",
+    "Finite self-duality checks",
+    "Archived n=6 explicit candidate, witnesses and kernel replay",
+    "Fresh toric/monomial full tables n=3..6 over four fields",
+    "Fresh toric/monomial fourth-stage checks n=7,8 over F32003"
+  ],
+  "not_certified": [
+    "Universal all-n theorem",
+    "Formal proof of toric kernel presentation",
+    "Formal proof that A,C is regular for every n",
+    "Uniform explicit syzygy generation",
+    "Integral exactness of a uniform explicit complex",
+    "Lean verification",
+    "Novelty"
+  ],
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

@@ -1,0 +1,3 @@
+field,pairs,transferred,q_coordinate_nonzero_before_transfer,q_coordinates_after_transfer,minimal_relation_checks_passed,minimal_relation_checks_failed,division_steps
+QQ,105,105,18,0,105,0,214
+F2,105,105,18,0,105,0,214

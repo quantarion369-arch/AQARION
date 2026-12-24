@@ -1,0 +1,455 @@
+{
+  "n": 6,
+  "defining_generator_order": [
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "h1_2",
+    "h1_3",
+    "h1_4",
+    "h1_5",
+    "h1_6",
+    "h2_3",
+    "h2_4",
+    "h2_5",
+    "h2_6",
+    "h3_4",
+    "h3_5",
+    "h3_6",
+    "h4_5",
+    "h4_6",
+    "h5_6"
+  ],
+  "candidate_order": [
+    {
+      "label": "U_1",
+      "degree": 6
+    },
+    {
+      "label": "U_2",
+      "degree": 6
+    },
+    {
+      "label": "U_3",
+      "degree": 6
+    },
+    {
+      "label": "U_4",
+      "degree": 6
+    },
+    {
+      "label": "U_5",
+      "degree": 6
+    },
+    {
+      "label": "V_1_2",
+      "degree": 9
+    },
+    {
+      "label": "V_1_3",
+      "degree": 9
+    },
+    {
+      "label": "V_1_4",
+      "degree": 9
+    },
+    {
+      "label": "V_1_5",
+      "degree": 9
+    },
+    {
+      "label": "V_1_6",
+      "degree": 9
+    },
+    {
+      "label": "V_2_1",
+      "degree": 9
+    },
+    {
+      "label": "V_2_3",
+      "degree": 9
+    },
+    {
+      "label": "V_2_4",
+      "degree": 9
+    },
+    {
+      "label": "V_2_5",
+      "degree": 9
+    },
+    {
+      "label": "V_2_6",
+      "degree": 9
+    },
+    {
+      "label": "V_3_1",
+      "degree": 9
+    },
+    {
+      "label": "V_3_2",
+      "degree": 9
+    },
+    {
+      "label": "V_3_4",
+      "degree": 9
+    },
+    {
+      "label": "V_3_5",
+      "degree": 9
+    },
+    {
+      "label": "V_3_6",
+      "degree": 9
+    },
+    {
+      "label": "V_4_1",
+      "degree": 9
+    },
+    {
+      "label": "V_4_2",
+      "degree": 9
+    },
+    {
+      "label": "V_4_3",
+      "degree": 9
+    },
+    {
+      "label": "V_4_5",
+      "degree": 9
+    },
+    {
+      "label": "V_4_6",
+      "degree": 9
+    },
+    {
+      "label": "V_5_1",
+      "degree": 9
+    },
+    {
+      "label": "V_5_2",
+      "degree": 9
+    },
+    {
+      "label": "V_5_3",
+      "degree": 9
+    },
+    {
+      "label": "V_5_4",
+      "degree": 9
+    },
+    {
+      "label": "V_5_6",
+      "degree": 9
+    },
+    {
+      "label": "V_6_1",
+      "degree": 9
+    },
+    {
+      "label": "V_6_2",
+      "degree": 9
+    },
+    {
+      "label": "V_6_3",
+      "degree": 9
+    },
+    {
+      "label": "V_6_4",
+      "degree": 9
+    },
+    {
+      "label": "V_6_5",
+      "degree": 9
+    },
+    {
+      "label": "W_1_2",
+      "degree": 9
+    },
+    {
+      "label": "W_1_3",
+      "degree": 9
+    },
+    {
+      "label": "W_1_4",
+      "degree": 9
+    },
+    {
+      "label": "W_1_5",
+      "degree": 9
+    },
+    {
+      "label": "W_1_6",
+      "degree": 9
+    },
+    {
+      "label": "W_2_1",
+      "degree": 9
+    },
+    {
+      "label": "W_2_3",
+      "degree": 9
+    },
+    {
+      "label": "W_2_4",
+      "degree": 9
+    },
+    {
+      "label": "W_2_5",
+      "degree": 9
+    },
+    {
+      "label": "W_2_6",
+      "degree": 9
+    },
+    {
+      "label": "W_3_1",
+      "degree": 9
+    },
+    {
+      "label": "W_3_2",
+      "degree": 9
+    },
+    {
+      "label": "W_3_4",
+      "degree": 9
+    },
+    {
+      "label": "W_3_5",
+      "degree": 9
+    },
+    {
+      "label": "W_3_6",
+      "degree": 9
+    },
+    {
+      "label": "W_4_1",
+      "degree": 9
+    },
+    {
+      "label": "W_4_2",
+      "degree": 9
+    },
+    {
+      "label": "W_4_3",
+      "degree": 9
+    },
+    {
+      "label": "W_4_5",
+      "degree": 9
+    },
+    {
+      "label": "W_4_6",
+      "degree": 9
+    },
+    {
+      "label": "W_5_1",
+      "degree": 9
+    },
+    {
+      "label": "W_5_2",
+      "degree": 9
+    },
+    {
+      "label": "W_5_3",
+      "degree": 9
+    },
+    {
+      "label": "W_5_4",
+      "degree": 9
+    },
+    {
+      "label": "W_5_6",
+      "degree": 9
+    },
+    {
+      "label": "W_6_1",
+      "degree": 9
+    },
+    {
+      "label": "W_6_2",
+      "degree": 9
+    },
+    {
+      "label": "W_6_3",
+      "degree": 9
+    },
+    {
+      "label": "W_6_4",
+      "degree": 9
+    },
+    {
+      "label": "W_6_5",
+      "degree": 9
+    },
+    {
+      "label": "T1_1_2_3",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_2_3",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_2_4",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_2_4",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_2_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_2_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_2_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_2_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_3_4",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_3_4",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_3_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_3_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_3_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_3_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_1_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_1_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_3_4",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_3_4",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_3_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_3_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_3_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_3_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_2_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_2_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_3_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T2_3_4_5",
+      "degree": 12
+    },
+    {
+      "label": "T1_3_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_3_4_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_3_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_3_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T1_4_5_6",
+      "degree": 12
+    },
+    {
+      "label": "T2_4_5_6",
+      "degree": 12
+    }
+  ],
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

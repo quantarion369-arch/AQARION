@@ -1,0 +1,399 @@
+[
+  {
+    "dimensions": [
+      1,
+      2
+    ],
+    "defects": [
+      1,
+      0
+    ],
+    "dimension": 2,
+    "basis_columns": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "raw_count": 1,
+    "redundancy": 0,
+    "name": "same_D_small",
+    "transition": [
+      2,
+      0,
+      2
+    ],
+    "initial_observables": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  },
+  {
+    "dimensions": [
+      1,
+      2,
+      3
+    ],
+    "defects": [
+      1,
+      1,
+      0
+    ],
+    "dimension": 3,
+    "basis_columns": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "raw_count": 1,
+    "redundancy": 0,
+    "name": "same_D_large",
+    "transition": [
+      1,
+      0,
+      1
+    ],
+    "initial_observables": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  {
+    "dimensions": [
+      1,
+      2,
+      3
+    ],
+    "defects": [
+      1,
+      1,
+      0
+    ],
+    "dimension": 3,
+    "basis_columns": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "raw_count": 1,
+    "redundancy": 0,
+    "name": "same_profile_cycle",
+    "transition": [
+      1,
+      2,
+      0
+    ],
+    "initial_observables": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  {
+    "dimensions": [
+      1,
+      2,
+      3
+    ],
+    "defects": [
+      1,
+      1,
+      0
+    ],
+    "dimension": 3,
+    "basis_columns": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "raw_count": 1,
+    "redundancy": 0,
+    "name": "same_profile_transient",
+    "transition": [
+      1,
+      2,
+      2
+    ],
+    "initial_observables": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  {
+    "dimensions": [
+      2,
+      4
+    ],
+    "defects": [
+      2,
+      0
+    ],
+    "dimension": 4,
+    "basis_columns": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "raw_count": 3,
+    "redundancy": 1,
+    "name": "redundant_dictionary",
+    "transition": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "initial_observables": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  {
+    "dimensions": [
+      2,
+      3
+    ],
+    "defects": [
+      1,
+      0
+    ],
+    "dimension": 3,
+    "basis_columns": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "raw_count": 2,
+    "redundancy": 0,
+    "name": "linear_vs_partition",
+    "transition": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "initial_observables": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "restricted_U_columns": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "-1",
+        "0"
+      ]
+    ]
+  }
+]
