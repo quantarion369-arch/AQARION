@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AQARION mathematical research: finite dynamics, Koopman operators, quotient systems, and reproducible verification.">
+<title>AQARION — Mathematical Research &amp; Evidence</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --panel: #121e30;
+  --text: #edf3fb;
+  --muted: #aab9cc;
+  --line: #2a3b52;
+  --accent: #79d6c3;
+  --blue: #8ebcff;
+  --gold: #f0c879;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 15% 0%, #18334a 0, transparent 38%), var(--bg);
+  color: var(--text);
+  font: 16px/1.65 system-ui, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { width: min(1080px, calc(100% - 36px)); margin: auto; }
+header { padding: 64px 0 42px; border-bottom: 1px solid var(--line); }
+.eyebrow {
+  color: var(--accent);
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.04; margin: 14px 0; }
+h2 { font-size: 1.65rem; margin: 0 0 14px; }
+h3 { font-size: 1.12rem; margin: 0 0 8px; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 720px; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 28px; }
+section { padding: 42px 0; border-bottom: 1px solid var(--line); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+}
+.card {
+  background: linear-gradient(145deg, var(--panel), #17263a);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 22px;
+}
+.card p, .small { color: var(--muted); }
+.tag {
+  display: inline-block;
+  color: var(--blue);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.note {
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  background: #1d2631;
+  color: var(--muted);
+  border-radius: 0 9px 9px 0;
+}
+ul { padding-left: 20px; color: var(--muted); }
+li { margin: 7px 0; }
+footer { padding: 28px 0 46px; color: var(--muted); font-size: .9rem; }
+.small { font-size: .88rem; }
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<div class="eyebrow">Independent mathematical research · Reproducible evidence</div>
+<h1>AQARION</h1>
+<p class="lead">
+<strong>Structure first. Evidence always.</strong><br>
+Research into finite dynamical systems, Koopman operators, quotient structures, and reproducible mathematical verification.
+</p>
+<nav aria-label="Main navigation">
+<a href="#research">Research</a>
+<a href="#releases">Releases</a>
+<a href="#evidence">Evidence policy</a>
+<a href="#repositories">Repositories</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="research">
+<div class="eyebrow">Research programme</div>
+<h2>Mathematics through structure and verification</h2>
+<div class="grid">
+<article class="card">
+<span class="tag">Finite dynamics</span>
+<h3>Finite dynamical systems</h3>
+<p>Study of finite sets equipped with self-maps, their orbit structure, induced partitions, and exact combinatorial properties.</p>
+</article>
+<article class="card">
+<span class="tag">Operator theory</span>
+<h3>Koopman observables</h3>
+<p>Investigation of composition operators, invariant observable spaces, quotient dynamics, and finite-horizon stability.</p>
+</article>
+<article class="card">
+<span class="tag">Classification</span>
+<h3>History and quotient structures</h3>
+<p>Classification of partition histories, loss profiles, structural invariants, and realizability mechanisms under finite maps.</p>
+</article>
+<article class="card">
+<span class="tag">Reproducibility</span>
+<h3>Exact computational audits</h3>
+<p>Independent checkers, explicit finite domains, machine-readable records, checksums, and transparent failure reporting.</p>
+</article>
+</div>
+</section>
+
+<section id="releases">
+<div class="eyebrow">Research artifacts</div>
+<h2>Public releases</h2>
+<div class="grid">
+<article class="card">
+<span class="tag">AQ-FDDS · Series 003–007</span>
+<h3>Finite Dynamical Systems research archive</h3>
+<p>A collection of finite-dynamics investigations, computational experiments, audit records, and supporting documentation.</p>
+<p class="small">Evidence status: finite computational experiments with documented scopes. These results are not represented as Lean-certified proofs.</p>
+<p><a href="../AQARION-QUANTARION-AI/research/AQARION-ZENODO/">Browse archive files →</a></p>
+</article>
+<article class="card">
+<span class="tag">AQ-TWOE · Paired progression</span>
+<h3>Paired-progression audit</h3>
+<p>Reproducible checks over 2,936 projected component records: 734 records at each of h = 4, 8, 16, and 32.</p>
+<p class="small">The stated checks report zero exceptions. The projection does not reconstruct the original graph, its full components, or the complete record-generation process. The general progression formula remains conjectural.</p>
+<p><a href="../AQARION-QUANTARION-AI/research/AQARION-ZENODO/">Browse research archive →</a></p>
+</article>
+</div>
+<p class="note">Release files and audit receipts are research artifacts, not evidence of peer review or journal acceptance. Zenodo metadata or deposit preparations should not be mistaken for an issued DOI.</p>
+</section>
+
+<section id="evidence">
+<div class="eyebrow">Evidence policy</div>
+<h2>Claims are labeled by what has actually been established</h2>
+<div class="grid">
+<article class="card">
+<h3>Mathematical proof</h3>
+<p>A proof supported by stated definitions, hypotheses, and valid mathematical reasoning.</p>
+</article>
+<article class="card">
+<h3>Formal verification</h3>
+<p>A declaration checked by a specified proof assistant and build environment. A computational test is not a formal proof.</p>
+</article>
+<article class="card">
+<h3>Computational verification</h3>
+<p>Finite checks with explicit domains, algorithms, independent implementations where available, and recorded outcomes. Conclusions remain bounded by the tested scope.</p>
+</article>
+<article class="card">
+<h3>Conjecture and open work</h3>
+<p>Unproved generalizations are identified as conjectural or unresolved, even when extensive finite tests support them.</p>
+</article>
+</div>
+<ul>
+<li>Definitions and assumptions should be explicit.</li>
+<li>Finite verification claims should state the tested range and method.</li>
+<li>Hashes establish artifact identity, not mathematical truth.</li>
+<li>Lean status is claimed only for declarations that actually build under the stated environment.</li>
+<li>Corrections and limitations belong in the public research record.</li>
+</ul>
+</section>
+
+<section id="repositories">
+<div class="eyebrow">Source code and collaboration</div>
+<h2>Repositories</h2>
+<div class="grid">
+<article class="card">
+<h3>AQARION</h3>
+<p>Main research repository, audit infrastructure, and public research record.</p>
+<a href="https://github.com/quantarion369-arch/AQARION">Open GitHub repository →</a>
+</article>
+<article class="card">
+<h3>AQARION-LEAN</h3>
+<p>Lean-based formalization and proof development.</p>
+<a href="https://github.com/quantarion369-arch/AQARION-LEAN">Open Lean repository →</a>
+</article>
+<article class="card">
+<h3>Aqarion-Fastapi</h3>
+<p>API and software infrastructure associated with the project.</p>
+<a href="https://github.com/quantarion369-arch/Aqarion-Fastapi">Open API repository →</a>
+</article>
+</div>
+<p class="small">For questions, reproducibility reports, or corrections, use the
+<a href="https://github.com/quantarion369-arch/AQARION/issues">AQARION issue tracker</a>.
+</p>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+AQARION · Mathematical research and reproducible evidence<br>
+Public repository history is the authoritative record for source changes, releases, and corrections.<br>
+Page prepared 24 December 2026.
+</div>
+</footer>
+
+</body>
+</html>
