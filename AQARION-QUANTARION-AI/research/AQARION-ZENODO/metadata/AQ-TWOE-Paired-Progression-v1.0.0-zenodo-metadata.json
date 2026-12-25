@@ -1,0 +1,29 @@
+{
+  "title": "AQ-TWOE Paired-Progression Audit: Finite Computational Verification of Two-Row Branch Structures",
+  "upload_type": "software",
+  "description": "A reproducible software and projected-data package auditing paired-progression properties in 2,936 finite AQ-TWOE component records, with 734 records for each of h = 4, 8, 16, 32. The verifier checks indexed-edge counts, k-coordinate increments, paired absolute x- and y-coordinate increments, and consistency of successive coordinate-difference signs for early and late edge families. The audit reports zero exceptions in the stated finite dataset. The projection preserves fields required for these checks but does not reconstruct the original graph, connected components, or full-record generation process; the original full dataset is not included. This is finite computational verification, not a proof for arbitrary parameters and not a Lean-verified theorem. The general progression formula remains a conjecture.",
+  "creators": [
+    {
+      "name": "James Aaron Skaggs"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-24",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "AQARION",
+    "finite dynamical systems",
+    "computational mathematics",
+    "reproducible research",
+    "paired progression",
+    "two-row branch structures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/quantarion369-arch/AQARION",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "exceptions": 0,
+  "global_results_match_original": true,
+  "h_results_match_original": true,
+  "indexed_edges_by_family": {
+    "early": 19084,
+    "late": 19084
+  },
+  "projection_bytes": 1754542,
+  "projection_field_check": "PASS",
+  "projection_file": "input_projection.json",
+  "projection_sha256": "e8669dc07211dd56c391287af9109b888ab40fd912a02691f918ce546636f82a",
+  "recomputed_checks": "PASS",
+  "records": 2936,
+  "records_by_h": {
+    "4": 734,
+    "8": 734,
+    "16": 734,
+    "32": 734
+  },
+  "source_bytes": 15154778,
+  "source_file": "aq_two_row_branch_full_records.json",
+  "source_sha256": "1ebc27f30b174b3092f2189950b055d1408df5b8a7dcc73d381837dc71bafbc7"
+}

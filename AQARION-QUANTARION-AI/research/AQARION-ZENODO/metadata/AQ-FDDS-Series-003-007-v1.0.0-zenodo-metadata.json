@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "title": "AQ-FDDS Series 003\u2013007: Exact Finite-Dynamics Experiments on Deterministic Maps, Partitions, and Koopman Pullbacks",
+  "creators": [
+    {
+      "name": "James Aaron"
+    }
+  ],
+  "description": "A reproducible software and data package containing five stages of exact finite-dynamics computational experiments concerning deterministic maps on finite sets, partitions, and Koopman pullback operators. Includes Python source, finite result reports, CSV data, logs, checksum manifests, release notes, and provenance information. These are finite computational audits over the ranges stated in the included README; they are not proofs for arbitrary n and are not Lean-certified. The AQ-FDDS-007 correction history and limitations are documented in the archive. Source snapshot: AQARION commit d60c08e90fcbb2f5eb75cc010b78a3cd35ff90b3. The archive is released under the MIT License.",
+  "publication_date": "2026-12-24",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "finite dynamical systems",
+    "Koopman operator",
+    "deterministic maps",
+    "partition refinement",
+    "exact computation",
+    "reproducible mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/quantarion369-arch/AQARION",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
