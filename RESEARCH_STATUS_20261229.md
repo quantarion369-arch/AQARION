@@ -51,3 +51,7 @@ m=8 set equality receipted 2026-12-27: exported map/criterion JSONs byte-identic
 ## Claim discipline
 
 No overclaims, no fabrication. Separate P / P conditional / CV exact scope / FV / CONJ / OPEN / DISP. Credit prior work (Kent-Shah, Freese/monounary congruences, Jakubikova-Poschel-Radeleczki principal congruences, Paige-Tarjan-Bonic, splitting-tree histories, voltage graphs, Kruskal/bottleneck); pair-orbit generation and canonical labelling are established foundations, not AQARION novelty. Novelty unestablished; MathSciNet/zbMATH gap remains.
+
+## Receipt addendum 2026-12-29
+
+FastAPI tests: 12 passed in 0.47s on Termux with fallback fastapi 0.95.2 / starlette 0.27.0 / pydantic 1.10.27 (pyproject modern pydantic-core has no Android wheel and Rust build failed); TEST_EXIT:0. Main-repo root pytest collection had 14 errors under wrong-repo invocation, not a FastAPI result.
