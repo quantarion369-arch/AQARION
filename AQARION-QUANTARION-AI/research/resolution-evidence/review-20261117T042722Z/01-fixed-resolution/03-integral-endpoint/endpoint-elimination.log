@@ -1,0 +1,17 @@
+proot warning: can't sanitize binding "/proc/self/fd/0": No such file or directory
+proot warning: can't sanitize binding "/proc/self/fd/1": No such file or directory
+proot warning: can't sanitize binding "/proc/self/fd/2": No such file or directory
+1.24.11
+COEFFICIENT_RING_ZZ: PASS
+ARCHIVED_D1_OVER_ZZ: PASS
+Checking archived generators under monomial map
+ARCHIVED_RELATIONS_VANISH: PASS
+Computing independent toric kernel over ZZ
+Eliminating five parameter variables over ZZ
+ELIMINATION_TRANSFER_EXACT: PASS
+INTEGRAL_GRAPH_ELIMINATION: PASS
+Independent kernel generators:
+| E3B3-AC E2B2-AC E1B1-AC E0B0-AC -B0B1+E2E3C -B0B2+E1E3C -B1B2+E0E3C -B0B3+E1E2C -B1B3+E0E2C -B2B3+E0E1C E1E2E3-AB0 E0E2E3-AB1 E0E1E3-AB2 E0E1E2-AB3 -B0B1B2+AE3C2 -B0B1B3+AE2C2 -B0B2B3+AE1C2 -B1B2B3+AE0C2 -B0B1B2B3+A2C3 |
+ARCHIVED_IDEAL_SUBSET_TORIC_KERNEL: PASS
+TORIC_KERNEL_SUBSET_ARCHIVED_IDEAL: PASS
+AQARION_ZZ_ENDPOINT_TORIC_IDEAL_EQUALITY_PASS

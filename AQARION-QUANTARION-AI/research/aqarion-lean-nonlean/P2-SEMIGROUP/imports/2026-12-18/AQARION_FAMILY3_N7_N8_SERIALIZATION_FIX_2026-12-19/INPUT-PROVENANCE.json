@@ -1,0 +1,24 @@
+{
+  "source": "/data/data/com.termux/files/home/aqarion-independent-check-ysyh_t1d/fam_6.m2",
+  "source_sha256": "e96c9682465520aa8e3c2686d60f2fb7a5ba7167c5b600512aa591d5ad2b6332",
+  "coefficient_field": "Preserved from original fam_6.m2",
+  "predictions": {
+    "7": {
+      "third_total": 350,
+      "third_degrees": {
+        "12": 35,
+        "16": 210,
+        "20": 105
+      }
+    },
+    "8": {
+      "third_total": 594,
+      "third_degrees": {
+        "14": 48,
+        "19": 336,
+        "24": 210
+      }
+    }
+  },
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

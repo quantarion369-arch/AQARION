@@ -1,0 +1,4 @@
+D1*S == 0: PASS
+image S subset ker D1: PASS
+ker D1 subset image S: PASS
+AQARION_SYZGEN_N4_QQ_PASS

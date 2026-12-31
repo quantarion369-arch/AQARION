@@ -1,0 +1,28 @@
+D1: imported and homogeneous
+D2: imported and homogeneous
+D3: imported and homogeneous
+D4: imported and homogeneous
+D5: imported and homogeneous
+D1*D2=0: PASS
+D2*D3=0: PASS
+D3*D4=0: PASS
+D4*D5=0: PASS
+Computing homology of the GIVEN matrices over QQ
+H1:
+0
+H1=0: PASS
+H2:
+0
+H2=0: PASS
+H3:
+0
+H3=0: PASS
+H4:
+0
+H4=0: PASS
+H5:
+0
+H5=0: PASS
+H0 is the endpoint cokernel of the archived D1:
+cokernel | E0B0-AC -E0B0+E3B3 -E1B1+E3B3 -E2B2+E3B3 -E0E1E2+AB3 E0E1E3-AB2 -E0E2E3+AB1 E1E2E3-AB0 -B2B3+E0E1C -B1B3+E0E2C B1B2-E0E3C -B0B3+E1E2C B0B2-E1E3C -B0B1+E2E3C |
+AQARION_GIVEN_COMPLEX_QQ_HOMOLOGY_PASS

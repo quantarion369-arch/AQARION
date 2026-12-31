@@ -1,0 +1,15 @@
+=== FRESH TORIC KERNEL ===
+| E3B3-AC E2B2-AC E1B1-AC E0B0-AC E1E2E3-AB0 E0E2E3-AB1 E0E1E3-AB2 E0E1E2-AB3 B2B3-E0E1C B1B3-E0E2C B0B3-E1E2C B1B2-E0E3C B0B2-E1E3C B0B1-E2E3C |
+=== HILBERT SERIES ===
+      3     4      5      7     8     9    12
+1 - 8T  - 3T  + 24T  - 24T  + 3T  + 8T  - T
+---------------------------------------------
+                    2 5       5
+              (1 - T ) (1 - T)
+=== WEIGHTED NUMERATOR ===
+           2     3    4
+1 + 2T + 6T  + 2T  + T
+=== NUMERATOR COEFFICIENTS ===
+{1, 2, 6, 2, 1}
+WEIGHTED DENOMINATOR: (1-z)^3*(1-z^2)^2
+AQARION_WEIGHTED_HILBERT_SYMMETRY_QQ_PASS

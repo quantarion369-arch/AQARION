@@ -1,0 +1,27 @@
+D1: imported homogeneous char3
+D2: imported homogeneous char3
+D3: imported homogeneous char3
+D4: imported homogeneous char3
+D5: imported homogeneous char3
+D1*D2=0 char3: PASS
+D2*D3=0 char3: PASS
+D3*D4=0 char3: PASS
+D4*D5=0 char3: PASS
+Computing homology char3
+H1:
+0
+H1=0 char3: PASS
+H2:
+0
+H2=0 char3: PASS
+H3:
+0
+H3=0 char3: PASS
+H4:
+0
+H4=0 char3: PASS
+H5:
+0
+H5=0 char3: PASS
+cokernel | E0B0-AC -E0B0+E3B3 -E1B1+E3B3 -E2B2+E3B3 -E0E1E2+AB3 E0E1E3-AB2 -E0E2E3+AB1 E1E2E3-AB0 -B2B3+E0E1C -B1B3+E0E2C B1B2-E0E3C -B0B3+E1E2C B0B2-E1E3C -B0B1+E2E3C |
+AQARION_CHAR3_HOMOLOGY_PASS
