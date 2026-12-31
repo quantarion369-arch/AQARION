@@ -1,0 +1,7 @@
+Normaliz 3.10.4
+------------------------------------------------------------
+with package(s) Flint e-antic nauty
+Copyright (C) 2007-2022  The Normaliz Team, University of Osnabrueck.
+This program comes with ABSOLUTELY NO WARRANTY; This is free software,
+and you are welcome to redistribute it under certain conditions;
+See COPYING for details.

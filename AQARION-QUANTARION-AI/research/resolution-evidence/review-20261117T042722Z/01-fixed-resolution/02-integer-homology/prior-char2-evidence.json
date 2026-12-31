@@ -1,0 +1,10 @@
+{
+  "field": "GF(2)",
+  "homology": "H1..H5 = 0",
+  "script": "homology_check_char2.m2",
+  "script_sha256": "23e5aa8f6bbda04ff50e83976e340e3dac182b5f0633d426a834cb1fc2e16673",
+  "log": "macaulay2-char2.log",
+  "archive_sha256": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+  "macaulay2": "1.24.11",
+  "status": "PASSED"
+}

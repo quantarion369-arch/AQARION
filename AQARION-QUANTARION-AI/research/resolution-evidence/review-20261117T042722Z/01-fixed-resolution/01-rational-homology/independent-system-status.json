@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-11-17T01:43:48.034879+00:00",
+  "archive_sha256": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+  "script_sha256": "66eb0f64ae61df401578987aa8ffee9f2c9caeffc1b1182f9bd19c72d3a43f50",
+  "status": "PASSED",
+  "homology_verified": true,
+  "field": "QQ",
+  "governance": "FROZEN / EXACT / NO PROMOTION",
+  "executable": "/usr/bin/M2",
+  "returncode": 0,
+  "success_marker_seen": true,
+  "finished_utc": "2026-11-17T01:43:54.250876+00:00"
+}

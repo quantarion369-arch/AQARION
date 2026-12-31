@@ -1,0 +1,17 @@
+{
+  "finalized_utc": "2026-11-17T02:57:47.394499+00:00",
+  "status": "PASSED",
+  "macaulay2_returncode": 0,
+  "outer_returncode": 0,
+  "missing_required_log_lines": [],
+  "source_script_sha256": "66eb0f64ae61df401578987aa8ffee9f2c9caeffc1b1182f9bd19c72d3a43f50",
+  "derived_script_sha256": "1e353b544df7744c9219a300dd296988fe9112a4ad1683fe7dd5026f003baf8f",
+  "coefficient_ring": "ZZ",
+  "all_five_maps_homogeneous": true,
+  "positive_homology_over_ZZ_verified": true,
+  "endpoint_description": "cokernel of archived D1",
+  "endpoint_is_ZZ_semigroup_ring_verified": false,
+  "all_characteristic_exactness_recorded": false,
+  "mathematics_rerun": false,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

@@ -1,0 +1,12 @@
+{
+  "finalized_utc": "2026-11-17T03:07:09.596486+00:00",
+  "status": "PASSED",
+  "outer_returncode": 0,
+  "macaulay2_returncode": 0,
+  "launch_error": null,
+  "missing_required_markers": [],
+  "integral_endpoint_toric_ideal_equality_verified": true,
+  "script_sha256": "fa9a187c2fe82705c0ee927ccab6b9503ce79baa7fc0d9a6b6d1c5afd16ee945",
+  "higher_homology_rerun": false,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

@@ -1,0 +1,9 @@
+{
+  "source_script_sha256": "66eb0f64ae61df401578987aa8ffee9f2c9caeffc1b1182f9bd19c72d3a43f50",
+  "derived_script_sha256": "1e353b544df7744c9219a300dd296988fe9112a4ad1683fe7dd5026f003baf8f",
+  "coefficient_ring": "ZZ",
+  "timeout_seconds": 600,
+  "success_marker": "AQARION_GIVEN_COMPLEX_ZZ_HOMOLOGY_PASS",
+  "scope": "Positive homology of archived matrices over ZZ; not yet identification of endpoint with ZZ[M]",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

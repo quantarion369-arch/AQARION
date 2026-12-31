@@ -1,0 +1,18 @@
+{
+  "previous_directory": "/data/data/com.termux/files/home/aqarion-zz-endpoint-elim.RitVa1",
+  "previous_script_sha256": "2c00e17b9e2ac71e4e248be152867de938491bb4c14bef7eca544791892e078e",
+  "script_sha256": "fa9a187c2fe82705c0ee927ccab6b9503ce79baa7fc0d9a6b6d1c5afd16ee945",
+  "change": "Rename helper variables only",
+  "renames": {
+    "parameterVars": "aqEndpointParameterVars",
+    "presentationVars": "aqEndpointPresentationVars",
+    "graphImages": "aqEndpointGraphImages",
+    "graphIdeal": "aqEndpointGraphEquations",
+    "eliminatedIdeal": "aqEndpointEliminatedIdeal",
+    "backMap": "aqEndpointBackMap",
+    "embedMap": "aqEndpointEmbedMap"
+  },
+  "coefficient_ring": "ZZ",
+  "timeout_seconds": 600,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

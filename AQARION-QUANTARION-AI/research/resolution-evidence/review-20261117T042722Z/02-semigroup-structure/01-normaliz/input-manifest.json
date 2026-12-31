@@ -1,0 +1,130 @@
+{
+  "previous_attempt_directory": "/data/data/com.termux/files/usr/tmp/aqarion-normaliz-n4.xzf9MZ",
+  "previous_input_sha256": "b5f8b1a1441747811a20b54ec9c027458018dac411d9eb5036dbda0e520d61a6",
+  "previous_manifest": {
+    "created_utc": "2026-11-17T02:26:10.431135+00:00",
+    "archive_sha256": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+    "variable_order": [
+      "A",
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "C"
+    ],
+    "coordinate_order": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "k"
+    ],
+    "generators": [
+      [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    "grading": [
+      1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "generator_scalar_degrees": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "input_sha256": "b5f8b1a1441747811a20b54ec9c027458018dac411d9eb5036dbda0e520d61a6",
+    "requested": [
+      "HilbertBasis",
+      "HilbertSeries",
+      "SupportHyperplanes"
+    ],
+    "scope": "Normaliz structural cross-check; not a homology or integral-exactness test",
+    "governance": "FROZEN / EXACT / NO PROMOTION"
+  },
+  "correction": "Remove erroneous row count after grading",
+  "input_sha256": "499647451bc5c707a4d2aecd8d73ab914725e5018fe0e26cdb9b703ae8be3ccf",
+  "mathematical_data_changed": false,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

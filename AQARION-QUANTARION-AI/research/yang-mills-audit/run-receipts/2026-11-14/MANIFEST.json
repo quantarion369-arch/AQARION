@@ -1,0 +1,50 @@
+{
+  "scope": "Unchanged local execution receipts, not proof validation",
+  "source_files": [
+    {
+      "path": "20261114T210607.478311Z/result.json",
+      "source_path": "/data/data/com.termux/files/home/yang-mills-audit/YM/submissions/openai-20261028/runs/20261114T210607.478311Z/result.json",
+      "bytes": 2519,
+      "sha256": "493a38b00d7c3398be67f5c01a0fe2ebe4a2ccb618994498baa3568575369062"
+    },
+    {
+      "path": "20261114T210805.943855Z/result.json",
+      "source_path": "/data/data/com.termux/files/home/yang-mills-audit/YM/submissions/openai-20261028/runs/20261114T210805.943855Z/result.json",
+      "bytes": 2718,
+      "sha256": "fca64e817fcfb7622c2cc242a5394612d9be07209cd7dee1f21b9694fe54133f"
+    },
+    {
+      "path": "20261114T210805.943855Z/dependency-cache.log",
+      "source_path": "/data/data/com.termux/files/home/yang-mills-audit/YM/submissions/openai-20261028/runs/20261114T210805.943855Z/dependency-cache.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "files": [
+    {
+      "path": "20261114T210607.478311Z/result.json",
+      "bytes": 2519,
+      "sha256": "493a38b00d7c3398be67f5c01a0fe2ebe4a2ccb618994498baa3568575369062"
+    },
+    {
+      "path": "20261114T210805.943855Z/dependency-cache.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "20261114T210805.943855Z/result.json",
+      "bytes": 2718,
+      "sha256": "fca64e817fcfb7622c2cc242a5394612d9be07209cd7dee1f21b9694fe54133f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1067,
+      "sha256": "e8f26ef033a3277c9690da0cf7799d7bff68df930170f50daeb2cd5fc2b51db8"
+    },
+    {
+      "path": "STATUS-SUMMARY.json",
+      "bytes": 780,
+      "sha256": "e9a7e0c272481debb35d3724ee0bd2a31258bcba5e8fbaba781afcea26c0b06e"
+    }
+  ]
+}

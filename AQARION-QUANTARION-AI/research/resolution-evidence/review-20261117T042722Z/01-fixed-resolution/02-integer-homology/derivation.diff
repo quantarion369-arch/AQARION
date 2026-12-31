@@ -1,0 +1,33 @@
+--- verified-QQ-checker
++++ derived-ZZ-checker
+@@ -3,7 +3,9 @@
+ -- Matrix convention: rows=target, columns=source.
+ -- Basis order is exactly the order in the JSON archive.
+ 
+-R = QQ[A,E0,E1,E2,E3,B0,B1,B2,B3,C, Degrees => {1,1,1,1,1,2,2,2,2,2}];
++R = ZZ[A,E0,E1,E2,E3,B0,B1,B2,B3,C, Degrees => {1,1,1,1,1,2,2,2,2,2}];
++assert(coefficientRing R === ZZ);
++print "COEFFICIENT_RING_ZZ: PASS";
+ 
+ F0 = R^{0};
+ F1 = R^{-3,-3,-3,-3,-3,-3,-3,-3,-4,-4,-4,-4,-4,-4};
+@@ -145,7 +147,7 @@
+ assert(D4*D5 == 0);
+ print "D4*D5=0: PASS";
+ 
+-print "Computing homology of the GIVEN matrices over QQ";
++print "Computing homology of the GIVEN matrices over ZZ";
+ 
+ H1 = prune homology(D1,D2);
+ print "H1:";
+@@ -181,7 +183,8 @@
+ print "H0 is the endpoint cokernel of the archived D1:";
+ print H0;
+ 
+-print "AQARION_GIVEN_COMPLEX_QQ_HOMOLOGY_PASS";
++print "AQARION_GIVEN_COMPLEX_ZZ_HOMOLOGY_PASS";
+ 
+ -- No replacement resolution was computed.
+--- No integral or positive-characteristic claim is made.
++-- This run tests integral positive homology only.
++-- Endpoint identification and base change are separate obligations.

@@ -1,0 +1,15 @@
+{
+  "source_sha256": "9971ad970af07e89c97ce4465ce99afb1d0fca0bad6bc1403399055365f42873",
+  "script_sha256": "09e62b05215dbd74a011cf5be2139bb6de87250445372a7de9fa024e6a539d1b",
+  "changed_columns_zero_based": [
+    28,
+    30,
+    32,
+    34
+  ],
+  "change": "Correct g-index pair in second relation per triple",
+  "presentation_changed": false,
+  "other_columns_changed": false,
+  "general_proof": "OPEN",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

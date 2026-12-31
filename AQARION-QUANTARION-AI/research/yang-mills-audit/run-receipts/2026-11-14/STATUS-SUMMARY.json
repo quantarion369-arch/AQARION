@@ -1,0 +1,22 @@
+[
+  {
+    "receipt": "20261114T210607.478311Z/result.json",
+    "started_utc": "2026-11-14T21:06:07.479735+00:00",
+    "finished_utc": "2026-11-14T21:06:19.062516+00:00",
+    "stage": "integrity",
+    "status": "passed",
+    "source_build_present_at_start": false,
+    "comparator_mode": "upstream development launcher; no Landrun isolation or external kernel",
+    "error_present": false
+  },
+  {
+    "receipt": "20261114T210805.943855Z/result.json",
+    "started_utc": "2026-11-14T21:08:05.946129+00:00",
+    "finished_utc": "2026-11-14T21:08:35.739772+00:00",
+    "stage": "all",
+    "status": "failed",
+    "source_build_present_at_start": false,
+    "comparator_mode": "upstream development launcher; no Landrun isolation or external kernel",
+    "error_present": true
+  }
+]

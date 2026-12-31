@@ -1,0 +1,47 @@
+--- previous-helper-names
++++ project-specific-helper-names
+@@ -58,10 +58,10 @@
+ ];
+ assert(coefficientRing W === ZZ);
+ 
+-parameterVars = take(gens W,5);
+-presentationVars = drop(gens W,5);
++aqEndpointParameterVars = take(gens W,5);
++aqEndpointPresentationVars = drop(gens W,5);
+ 
+-graphImages = {
++aqEndpointGraphImages = {
+     s,
+     x0*s,
+     x1*s,
+@@ -74,23 +74,23 @@
+     x0*x1*x2*x3*s^2
+ };
+ 
+-graphIdeal = ideal apply(
++aqEndpointGraphEquations = ideal apply(
+     toList(0..9),
+-    i -> presentationVars#i - graphImages#i
++    i -> aqEndpointPresentationVars#i - aqEndpointGraphImages#i
+ );
+ 
+ print "Eliminating five parameter variables over ZZ";
+-eliminatedIdeal = eliminate(parameterVars,graphIdeal);
++aqEndpointEliminatedIdeal = eliminate(aqEndpointParameterVars,aqEndpointGraphEquations);
+ 
+-backMap = map(
++aqEndpointBackMap = map(
+     R,W,
+     join(apply(5,i -> 0_R),gens R)
+ );
+-embedMap = map(W,R,presentationVars);
++aqEndpointEmbedMap = map(W,R,aqEndpointPresentationVars);
+ 
+-K = backMap eliminatedIdeal;
++K = aqEndpointBackMap aqEndpointEliminatedIdeal;
+ 
+-assert(embedMap(K) == eliminatedIdeal);
++assert(aqEndpointEmbedMap(K) == aqEndpointEliminatedIdeal);
+ print "ELIMINATION_TRANSFER_EXACT: PASS";
+ print "INTEGRAL_GRAPH_ELIMINATION: PASS";
+ 

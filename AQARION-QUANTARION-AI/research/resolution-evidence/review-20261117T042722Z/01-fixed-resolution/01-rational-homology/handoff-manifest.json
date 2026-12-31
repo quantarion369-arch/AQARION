@@ -1,0 +1,172 @@
+{
+  "created_utc": "2026-11-17T01:31:24.464246+00:00",
+  "archive_filename": "AQARION-complete-complex-20261114T163933580791Z.json",
+  "archive_sha256": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+  "generated_script": "homology_check_fixed.m2",
+  "generated_script_sha256": "66eb0f64ae61df401578987aa8ffee9f2c9caeffc1b1182f9bd19c72d3a43f50",
+  "variables": [
+    "A",
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "C"
+  ],
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "module_scalar_shifts": [
+    [
+      0
+    ],
+    [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    [
+      12
+    ]
+  ],
+  "matrix_shapes": {
+    "D1": [
+      1,
+      14
+    ],
+    "D2": [
+      14,
+      35
+    ],
+    "D3": [
+      35,
+      35
+    ],
+    "D4": [
+      35,
+      14
+    ],
+    "D5": [
+      14,
+      1
+    ]
+  },
+  "translation": "Restricted Python polynomial AST to Macaulay2 syntax",
+  "power_translation": "Python ** becomes Macaulay2 ^",
+  "test": "homology(Di,Di+1), i=1..4; kernel(D5)",
+  "macaulay2_executed": false,
+  "archive_modified": false
+}

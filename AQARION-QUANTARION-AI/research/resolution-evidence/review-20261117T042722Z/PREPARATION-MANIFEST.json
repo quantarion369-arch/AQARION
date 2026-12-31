@@ -1,0 +1,23 @@
+{
+  "prepared_utc": "2026-11-17T04:27:24.489301+00:00",
+  "scope": "Evidence preparation; no mathematical rerun",
+  "source_directories": {
+    "01-fixed-resolution/01-rational-homology": "/data/data/com.termux/files/home/aqarion-qq-resolution-evidence-lqy1wjy8",
+    "01-fixed-resolution/02-integer-homology": "/data/data/com.termux/files/home/aqarion-zz-homology.GUAVhq",
+    "01-fixed-resolution/03-integral-endpoint": "/data/data/com.termux/files/home/aqarion-zz-endpoint-names-fixed.tsr7m54o",
+    "02-semigroup-structure/01-normaliz": "/data/data/com.termux/files/home/aqarion-normaliz-n4-fixed.SrNIaa",
+    "02-semigroup-structure/02-gorenstein-hilbert": "/data/data/com.termux/files/home/aqarion-gorenstein-hilbert.xIbubd",
+    "03-family-finite-case/n4-QQ-corrected": "/data/data/com.termux/files/home/aqarion-syzgen-n4-triple-fixed.bVozVW"
+  },
+  "checked_primary_hashes": {
+    "/data/data/com.termux/files/home/aqarion-independent-check-ysyh_t1d/AQARION-complete-complex-20261114T163933580791Z.json": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+    "/data/data/com.termux/files/home/aqarion-zz-homology.GUAVhq/homology_check_ZZ.m2": "1e353b544df7744c9219a300dd296988fe9112a4ad1683fe7dd5026f003baf8f",
+    "/data/data/com.termux/files/home/aqarion-zz-endpoint-names-fixed.tsr7m54o/endpoint-elimination.m2": "fa9a187c2fe82705c0ee927ccab6b9503ce79baa7fc0d9a6b6d1c5afd16ee945",
+    "/data/data/com.termux/files/home/aqarion-syzgen-n4-triple-fixed.bVozVW/syzgen_n4_QQ_triple_fixed.m2": "09e62b05215dbd74a011cf5be2139bb6de87250445372a7de9fa024e6a539d1b"
+  },
+  "original_staged_file_count": 6,
+  "branch": "review/aqarion-evidence-u7qcntie",
+  "commit_performed": false,
+  "push_performed": false,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

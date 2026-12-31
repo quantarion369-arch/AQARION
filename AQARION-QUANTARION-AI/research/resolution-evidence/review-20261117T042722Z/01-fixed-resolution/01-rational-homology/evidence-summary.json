@@ -1,0 +1,11 @@
+{
+  "preserved_utc": "2026-11-17T01:48:31.335869+00:00",
+  "source_directory": "/data/data/com.termux/files/home/aqarion-independent-check-ysyh_t1d",
+  "source_directory_modified": false,
+  "claim": "Macaulay2 verified vanishing positive homology of the supplied archived complex over QQ",
+  "archive_sha256": "1a9f22866a38f135859a41616f18a5756e7fdecc921a2f36b078c20db334a8a0",
+  "executed_script_sha256": "66eb0f64ae61df401578987aa8ffee9f2c9caeffc1b1182f9bd19c72d3a43f50",
+  "lean_formalization_verified_by_this_package": false,
+  "integral_exactness_verified_by_this_package": false,
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}

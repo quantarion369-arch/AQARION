@@ -1,0 +1,102 @@
+{
+  "source_receipt_directory": "/data/data/com.termux/files/home/aqarion-normaliz-n4-fixed.SrNIaa",
+  "normaliz_input_sha256": "499647451bc5c707a4d2aecd8d73ab914725e5018fe0e26cdb9b703ae8be3ccf",
+  "previous_output_sha256": "2099ad15c6825a93077c0e11fea56ea9655a8466518a74d43499110a183a8b13",
+  "hilbert_basis_equals_generators": true,
+  "extreme_rays_equal_generators": true,
+  "support_forms_match": true,
+  "previous_normality_verdict_found": true,
+  "kappa": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "support_values_at_kappa": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "transformed_generators_for_macaulay2": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      2
+    ]
+  ],
+  "scope": "Fixed ten-generator monoid; not archived-complex exactness",
+  "governance": "FROZEN / EXACT / NO PROMOTION"
+}
