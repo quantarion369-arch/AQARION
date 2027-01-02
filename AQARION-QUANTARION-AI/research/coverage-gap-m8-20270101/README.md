@@ -10,6 +10,8 @@ OPEN. No novelty claimed. Theorem U P conditional, unchanged.
 - Length distribution lengths 3-7: 4, 15, 26, 11, 5
 - gap61.pkl SHA256:
   c114db2d76b912e78a7b15cfb480e1ef7516da18e93a3e3c2dc6c5926c1bce9d
+- gap61.txt SHA256:
+  22646db26f83bacee0befd00e08c37c031b0828eacb098bcf20f5cab4f1d07a0
 
 The pickle read-back check verifies serialization round trip only.
 It does not independently validate the predicates or generator.
